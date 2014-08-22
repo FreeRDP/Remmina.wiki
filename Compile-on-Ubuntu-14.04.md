@@ -2,7 +2,7 @@
 
 These are instructions for people who want to test the latest version of Remmina on Ubuntu 14.04.
 
-You will obtain Remmina and FreeRDP compiled under the /opt/remmina_devel/ subdir, so they will not mess up your system too much.
+You will obtain Remmina and FreeRDP compiled under the /opt/remmina_devel/ subdir, so they will not mess up your system too much. This is ideal for testing remmina.
 
 You will also find the uninstall instruction at the bottom of this page.
 
