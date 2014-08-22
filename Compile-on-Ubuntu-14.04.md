@@ -8,8 +8,6 @@ You will also find the uninstall instruction at the bottom of this page.
 
 Initial write: Aug 20 2014.
 
-**UNTESTED** guide, use it at your own risk.
-
 **1.** Install all packages required to build freerdp and remmina:
 ```
 sudo apt-get install build-essential git-core cmake libssl-dev libx11-dev libxext-dev libxinerama-dev \
