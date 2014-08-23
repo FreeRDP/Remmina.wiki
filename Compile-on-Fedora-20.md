@@ -1,0 +1,114 @@
+# Quick and dirty guide for compiling remmina on Fedora 20
+
+These are instructions for people who want to test the latest version of Remmina on Fedora 20
+
+You will obtain Remmina and FreeRDP compiled under the /opt/remmina_devel/ subdir, so they will not mess up your system too much. This is ideal for testing remmina.
+
+You will also find the uninstall instruction at the bottom of this page.
+
+Initial write: Aug 23 2014.
+
+*UNTESTED*: use at your own risk
+
+**1.** Update your system and install all packages required to build freerdp and remmina:
+```
+sudo yum -y update
+```
+and reboot if needed. Then install packages for freerdp
+```
+sudo yum install gcc gcc-c++ cmake openssl-devel libX11-devel libXext-devel \
+  libXinerama-devel libXcursor-devel \
+  libXdamage-devel libXv-devel libxkbfile-devel alsa-lib-devel cups-devel ffmpeg-devel glib2-devel \
+  pulseaudio-libs-devel git libssh-devel libXi-devel libXtst-devel xmlto gstreamer1-devel \
+  libXrandr-devel gstreamer1-plugins-base-devel 
+```
+and then install pachages for remmina
+```
+sudo yum install gtk3-devel libgcrypt-devel libssh-devel libxkbfile-devel openjpeg2-devel \
+ gnutls-devel libgnome-keyring-devel avahi-ui-devel avahi-ui-gtk3 \
+ libvncserver-devel libappindicator-devel libappindicator-gtk3-devel vte3-devel \
+ telepathy-glib-devel
+```
+**2.** Remove freerdp-x11 package and all packages containing the string remmina in the package name.
+
+```
+sudo rpm -e remmina remmina-devel remmina-plugins-gnome remmina-plugins-nx remmina-plugins-rdp remmina-plugins-telepathy remmina-plugins-vnc remmina-plugins-xdmcp
+```
+
+**3.** Create a new directory for development in your home directory, and cd into it
+```
+mkdir ~/remmina_devel
+cd ~/remmina_devel
+```
+**4.** Download the latest source code of FreeRDP from its master branch
+```
+git clone https://github.com/FreeRDP/FreeRDP.git
+cd FreeRDP
+```
+**5.** Configure FreeRDP for compilation (don't forget to include -DWITH_PULSE=ON)
+```
+cmake -DCMAKE_BUILD_TYPE=Debug -DWITH_SSE2=ON -DWITH_PULSE=ON -DCMAKE_INSTALL_PREFIX:PATH=/opt/remmina_devel/freerdp .
+```
+Please note that the above line will make FreeRDP install in /opt/remmina_devel/freerdp
+
+**6.** Compile FreeRDP and install
+```
+make && sudo make install
+```
+**7.** Make your system dinamic loader aware of the new libraries you installed. For Ubuntu x64:
+```
+echo /opt/remmina_devel/freerdp/lib/x86_64-linux-gnu/ | sudo tee /etc/ld.so.conf.d/freerdp_devel.conf > /dev/null
+sudo ldconfig
+```
+For ubuntu 32 bit you have to change the path of the source lib folder in the first line.
+
+**8.** Link executable in /usr/local/bin
+```
+sudo ln -s /opt/remmina_devel/freerdp/bin/xfreerdp /usr/local/bin/
+```
+**9.** Test the new freerdp by connecting to a RDP host
+```
+xfreerdp +clipboard /sound:rate:44100,channel:2 /v:hostname /u:username
+```
+If you will get wrong colors on the remote desktop, the problem is due to a recent bug in freerdp. It will not be a problem for remmina. So you can continue.
+
+**10.** Now clone remmina gtk3 repository to your devel dir:
+```
+cd ~/remmina_devel
+git clone https://github.com/FreeRDP/Remmina.git -b gtk3
+```
+Note: in the next days, the main development of Remmina will switch to the master Remmina branch, so the above line will be changed.
+
+**11.** Configure Remmina for compilation
+```
+cd Remmina
+cmake -DCMAKE_BUILD_TYPE=Debug -DCMAKE_INSTALL_PREFIX:PATH=/opt/remmina_devel/remmina -DCMAKE_PREFIX_PATH=/opt/remmina_devel/freerdp --build=build .
+```
+**12.** Compile remmina and install it
+```
+make && sudo make install
+```
+**13.** Link the executable
+```
+sudo ln -s /opt/remmina_devel/remmina/bin/remmina /usr/local/bin/
+```
+**14.** Run remmina
+```
+remmina
+```
+Please note that icons and launcher files are not installed, so don't search for remmina using Unity Dash.
+
+## Uninstall everything
+**1.** Remove the devel directory
+```
+rm -rf ~/remmina_devel/
+```
+**2.** Remove the binary directory
+```
+sudo rm -rf /opt/remmina_devel/
+```
+**3.** Cleanup symlinks and dynamic loader
+```
+sudo rm /etc/ld.so.conf.d/freerdp_devel.conf /usr/local/bin/remmina /usr/local/bin/xfreerdp
+sudo ldconfig
+```
