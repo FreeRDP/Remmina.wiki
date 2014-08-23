@@ -26,7 +26,7 @@ and then install pachages for remmina
 ```
 sudo yum install gtk3-devel libgcrypt-devel libssh-devel libxkbfile-devel openjpeg2-devel \
  gnutls-devel libgnome-keyring-devel avahi-ui-devel avahi-ui-gtk3 \
- libvncserver-devel libappindicator-devel libappindicator-gtk3-devel vte3-devel \
+ libvncserver-devel vte3-devel \
  telepathy-glib-devel
 ```
 **2.** Remove freerdp-x11 package and all packages containing the string remmina in the package name.
@@ -82,7 +82,7 @@ Note: in the next days, the main development of Remmina will switch to the maste
 **11.** Configure Remmina for compilation
 ```
 cd Remmina
-cmake -DCMAKE_BUILD_TYPE=Debug -DCMAKE_INSTALL_PREFIX:PATH=/opt/remmina_devel/remmina -DCMAKE_PREFIX_PATH=/opt/remmina_devel/freerdp --build=build .
+cmake -DCMAKE_BUILD_TYPE=Debug -DCMAKE_INSTALL_PREFIX:PATH=/opt/remmina_devel/remmina -DCMAKE_PREFIX_PATH=/opt/remmina_devel/freerdp --build=build -DWITH_APPINDICATOR=OFF .
 ```
 **12.** Compile remmina and install it
 ```
