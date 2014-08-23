@@ -55,12 +55,12 @@ Please note that the above line will make FreeRDP install in /opt/remmina_devel/
 ```
 make && sudo make install
 ```
-**7.** Make your system dinamic loader aware of the new libraries you installed. For Ubuntu x64:
+**7.** Make your system dinamic loader aware of the new libraries you installed. For Fedora x64:
 ```
 echo /opt/remmina_devel/freerdp/lib64/ | sudo tee /etc/ld.so.conf.d/freerdp_devel.conf > /dev/null
 sudo ldconfig
 ```
-For ubuntu 32 bit you have to change the path of the source lib folder in the first line.
+For fedora 32 bit (i686) you have to change the path of the source lib folder in the first line.
 
 **8.** Link executable in /usr/local/bin
 ```
