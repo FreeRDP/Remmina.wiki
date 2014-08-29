@@ -8,6 +8,8 @@ You will also find the uninstall instruction at the bottom of this page.
 
 Initial write: Aug 23 2014.
 
+Updated: Aug 30 2014 (compile with libappindicator)
+
 *UNTESTED*: use at your own risk
 
 **1.** Update your system and install all packages required to build freerdp and remmina:
@@ -26,7 +28,7 @@ and then install pachages for remmina
 ```
 sudo yum install gtk3-devel libgcrypt-devel libssh-devel libxkbfile-devel openjpeg2-devel \
  gnutls-devel libgnome-keyring-devel avahi-ui-devel avahi-ui-gtk3 \
- libvncserver-devel vte3-devel \
+ libvncserver-devel vte3-devel libappindicator-gtk3 libappindicator-gtk3-devel \
  telepathy-glib-devel
 ```
 **2.** Remove freerdp-x11 package and all packages containing the string remmina in the package name.
@@ -82,7 +84,7 @@ Note: in the next days, the main development of Remmina will switch to the maste
 **11.** Configure Remmina for compilation
 ```
 cd Remmina
-cmake -DCMAKE_BUILD_TYPE=Debug -DCMAKE_INSTALL_PREFIX:PATH=/opt/remmina_devel/remmina -DCMAKE_PREFIX_PATH=/opt/remmina_devel/freerdp --build=build -DWITH_APPINDICATOR=OFF .
+cmake -DCMAKE_BUILD_TYPE=Debug -DCMAKE_INSTALL_PREFIX:PATH=/opt/remmina_devel/remmina -DCMAKE_PREFIX_PATH=/opt/remmina_devel/freerdp --build=build .
 ```
 **12.** Compile remmina and install it
 ```
@@ -96,7 +98,10 @@ sudo ln -s /opt/remmina_devel/remmina/bin/remmina /usr/local/bin/
 ```
 remmina
 ```
-Please note that icons and launcher files are not installed, so don't search for remmina using Unity Dash.
+NOTES for execution:
+* Icons and .desktop files are not installed, so don't search for remmina in Gnome Shell. You can only launch it from a terminal or pressing ALT-F2 and typing remmina.
+* Gnome Shell will never show you the system tray icon and menu. We will implement it in the future.
+* XFCE and other desktop will never show you the system tray icon if you are executing remmina from its compilation direcotry (~/remmina_devel/Remmina) because it contains a directory named remmina. See [Bug #1363277 on launchpad](https://bugs.launchpad.net/libappindicator/+bug/1363277)
 
 ## Uninstall everything
 **1.** Remove the devel directory
