@@ -1,5 +1,15 @@
 Welcome to the Remmina wiki!
 
+## CURRENT STATUS ##
+
+The master branch of FreeRDP/Remmina is broken, just don't try to compile it.
+
+Please use the gtk3 branch of FreeRDP/Remmina repository.
+
+Also don't try to compile against freerdp 1.0, it's too old. Remmina currently compiles only with the latest FreeRDP repository master branch.
+
+## REMMINA COMPILATION GUIDES ##
+
 * How to compile on Ubuntu 14.04: [Compile-on-Ubuntu-14.04](Compile-on-Ubuntu-14.04)
 * How to compile on Fedora 20: [Compile-on-Fedora-20](Compile-on-Fedora-20)
 
