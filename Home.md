@@ -1,5 +1,7 @@
 Welcome to the Remmina wiki!
 
+This pages is for developers and tester of the next release of Remmina.
+
 ## CURRENT STATUS ##
 
 The master branch of FreeRDP/Remmina is broken, just don't try to compile it.
