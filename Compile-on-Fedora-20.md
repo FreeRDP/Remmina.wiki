@@ -6,9 +6,10 @@ You will obtain Remmina and FreeRDP compiled under the /opt/remmina_devel/ subdi
 
 You will also find the uninstall instruction at the bottom of this page.
 
-Initial write: Aug 23 2014.
-
-Updated: Aug 30 2014 (compile with libappindicator)
+ChangeLog:
+- Initial write: Aug 23 2014.
+- Updated: Aug 30 2014 (compile with libappindicator)
+- Updated: Sep 2 2014 (notes for Gnome Shell Users)
 
 *UNTESTED*: use at your own risk
 
