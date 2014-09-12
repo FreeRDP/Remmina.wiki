@@ -16,5 +16,5 @@ Also don't try to compile against freerdp 1.0, it's too old. Remmina currently c
 * How to compile on Fedora 20: [Compile-on-Fedora-20](Compile-on-Fedora-20)
 
 ## PPA For Ubuntu and some derivatives ##
-The last compiled PPA is here: [Lates temporary PPA](https://launchpad.net/%7E9v-shaun-42/+archive/ubuntu/remmina-giox069)
+The last compiled PPA is here: [Latest temporary PPA](https://launchpad.net/%7E9v-shaun-42/+archive/ubuntu/remmina-giox069)
 
