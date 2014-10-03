@@ -67,7 +67,6 @@ xfreerdp +clipboard /sound:rate:44100,channel:2 /v:hostname /u:username
 cd ~/remmina_devel
 git clone https://github.com/FreeRDP/Remmina.git -b next
 ```
-Note: in the next days, the main development of Remmina will switch to the master Remmina branch, so the above line will be changed.
 
 **11.** Configure Remmina for compilation
 ```
