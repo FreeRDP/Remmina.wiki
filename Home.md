@@ -4,11 +4,9 @@ This pages is for developers and tester of the next release of Remmina.
 
 ## CURRENT STATUS ##
 
-The master branch of FreeRDP/Remmina is broken, just don't try to compile it.
+"master" branch: the 1.1.0 stable version, which compiles with freerdp 1.1 stable
 
-Please use the gtk3 branch of FreeRDP/Remmina repository.
-
-Also don't try to compile against freerdp 1.0, it's too old. Remmina currently compiles only with the latest FreeRDP repository master branch.
+"next" branch: the future 1.2.0 version, which compiles with current freerdp master branch and will compile with freerdp 1.2 when released.
 
 ## REMMINA COMPILATION GUIDES ##
 
