@@ -7,6 +7,7 @@ You will obtain Remmina and FreeRDP compiled under the /opt/remmina_devel/ subdi
 You will also find the uninstall instruction at the bottom of this page.
 
 Initial write: Aug 20 2014.
+Update Oct 3 2014: changed branch name from gtk3 to next
 
 **1.** Install all packages required to build freerdp and remmina:
 ```
@@ -61,10 +62,10 @@ sudo ln -s /opt/remmina_devel/freerdp/bin/xfreerdp /usr/local/bin/
 xfreerdp +clipboard /sound:rate:44100,channel:2 /v:hostname /u:username
 ```
 
-**10.** Now clone remmina gtk3 repository to your devel dir:
+**10.** Now clone remmina repository, "next" branch, to your devel dir:
 ```
 cd ~/remmina_devel
-git clone https://github.com/FreeRDP/Remmina.git -b gtk3
+git clone https://github.com/FreeRDP/Remmina.git -b next
 ```
 Note: in the next days, the main development of Remmina will switch to the master Remmina branch, so the above line will be changed.
 
