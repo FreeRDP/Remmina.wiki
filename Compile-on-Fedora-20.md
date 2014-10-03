@@ -10,6 +10,7 @@ ChangeLog:
 - Initial write: Aug 23 2014.
 - Updated: Aug 30 2014 (compile with libappindicator)
 - Updated: Sep 2 2014 (notes for Gnome Shell Users)
+- Update: Oct 3 2014 (chenge from branch "gtk3" to "next")
 
 *UNTESTED*: use at your own risk
 
@@ -75,12 +76,11 @@ xfreerdp +clipboard /sound:rate:44100,channel:2 /v:hostname /u:username
 ```
 If you will get wrong colors on the remote desktop, the problem is due to a recent bug in freerdp. It will not be a problem for remmina. So you can continue.
 
-**10.** Now clone remmina gtk3 repository to your devel dir:
+**10.** Now clone remmina repository, branch "next" to your devel dir:
 ```
 cd ~/remmina_devel
-git clone https://github.com/FreeRDP/Remmina.git -b gtk3
+git clone https://github.com/FreeRDP/Remmina.git -b next
 ```
-Note: in the next days, the main development of Remmina will switch to the master Remmina branch, so the above line will be changed.
 
 **11.** Configure Remmina for compilation
 ```
