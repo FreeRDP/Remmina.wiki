@@ -4,7 +4,7 @@ This pages is for developers and tester of the next release of Remmina.
 
 ## CURRENT STATUS ##
 
-"master" branch: the 1.1.0 stable version, which compiles with freerdp 1.1 stable
+"master" branch: the 1.1.1 stable version, which compiles with freerdp 1.1 stable
 
 "next" branch: the future 1.2.0 version, which compiles with current freerdp master branch and will compile with freerdp 1.2 when released.
 
