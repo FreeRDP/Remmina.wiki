@@ -6,8 +6,11 @@ You will obtain Remmina and FreeRDP compiled under the /opt/remmina_devel/ subdi
 
 You will also find the uninstall instruction at the bottom of this page.
 
-Initial write: Aug 20 2014.
-Update Oct 3 2014: changed branch name from gtk3 to next
+**Changelog**
+* Initial write: Aug 20 2014.
+* Update Oct 3 2014: changed branch name from gtk3 to next
+* Update Oct 15 2014: addedd -DWITH_CUPS=on -DWITH_WAYLAND=off to freerdp parameters
+
 
 **1.** Install all packages required to build freerdp and remmina:
 ```
@@ -38,7 +41,7 @@ cd FreeRDP
 ```
 **5.** Configure FreeRDP for compilation (don't forget to include -DWITH_PULSE=ON)
 ```
-cmake -DCMAKE_BUILD_TYPE=Debug -DWITH_SSE2=ON -DWITH_PULSE=ON -DCMAKE_INSTALL_PREFIX:PATH=/opt/remmina_devel/freerdp .
+cmake -DCMAKE_BUILD_TYPE=Debug -DWITH_SSE2=ON -DWITH_CUPS=on -DWITH_WAYLAND=off -DWITH_PULSE=on -DCMAKE_INSTALL_PREFIX:PATH=/opt/remmina_devel/freerdp .
 ```
 Please note that the above line will make FreeRDP install in /opt/remmina_devel/freerdp
 
