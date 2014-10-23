@@ -1,6 +1,6 @@
-# Quick and dirty guide for compiling remmina on ubuntu 14.04
+# Quick and dirty guide for compiling remmina on ubuntu 14.04 and 14.10
 
-These are instructions for people who want to test the latest version of Remmina on Ubuntu 14.04.
+These are instructions for people who want to test the latest version of Remmina on Ubuntu 14.04 and Ubuntu 14.10
 
 You will obtain Remmina and FreeRDP compiled under the /opt/remmina_devel/ subdir, so they will not mess up your system too much. This is ideal for testing remmina.
 
@@ -10,6 +10,7 @@ You will also find the uninstall instruction at the bottom of this page.
 * Initial write: Aug 20 2014.
 * Update Oct 3 2014: changed branch name from gtk3 to next
 * Update Oct 15 2014: addedd -DWITH_CUPS=on -DWITH_WAYLAND=off to freerdp parameters
+* Update Oct 23 2014: tested on ubuntu 14.10
 
 
 **1.** Install all packages required to build freerdp and remmina:
