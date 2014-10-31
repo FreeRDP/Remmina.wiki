@@ -1,4 +1,4 @@
-Useful links and notes
+Use this page to add useful links and notes to help out with the development
 
 # GTK3
 
