@@ -1,7 +1,7 @@
 Welcome to the Remmina wiki!
 
 ## FOR END USERS ##
-Usually remmina is included in your linux distribution or in an external repository. Don not ask for distribution packages or precompiled binaries here. This is a development site.
+Usually remmina is included in your linux distribution or in an external repository. Do not ask for distribution packages or precompiled binaries here. This is a development site.
 
 ### For Ubuntu users we have an official PPA ###
 https://launchpad.net/~remmina-ppa-team/+archive/ubuntu/remmina-next
