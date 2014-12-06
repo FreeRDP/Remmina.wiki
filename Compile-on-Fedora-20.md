@@ -1,6 +1,6 @@
 # Quick and dirty guide for compiling remmina on Fedora 20
 
-These are instructions for people who want to test the latest version of Remmina on Fedora 20
+These are the instructions for people who want to test the latest version of Remmina on Fedora 20
 
 You will obtain Remmina and FreeRDP compiled under the /opt/remmina_devel/ subdir, so they will not mess up your system too much. This is ideal for testing remmina.
 
