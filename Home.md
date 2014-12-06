@@ -1,14 +1,26 @@
 Welcome to the Remmina wiki!
 
-This pages is for developers and tester of the next release of Remmina.
+## FOR END USERS ##
+Usually remmina is included in your linux distribution or in an external repository. Don not ask for distribution packages or precompiled binaries here. This is a development site.
 
-## CURRENT STATUS ##
+### For Ubuntu users we have an official PPA ###
+https://launchpad.net/~remmina-ppa-team/+archive/ubuntu/remmina-next
+
+To install it, just copy and paste the following three lines on a terminal window
+```
+sudo apt-add-repository ppa:remmina-ppa-team/remmina-next
+sudo apt-get update
+sudo apt-get install remmina
+```
+
+## FOR DEVELOPERS, PACKAGERS AND TESTERS ##
+### CURRENT STATUS ###
 
 "master" branch: the 1.1.1 stable version, which compiles with freerdp 1.1 stable
 
 "next" branch: the future 1.2.0 version, which compiles with current freerdp master branch and will compile with freerdp 1.2 when released.
 
-## REMMINA COMPILATION GUIDES ##
+### REMMINA COMPILATION GUIDES ###
 
 * How to compile "next" branch on Ubuntu 14.04 and 14.10: [Compile-on-Ubuntu-14.04-and-14.10](Compile-on-Ubuntu-14.04-and-14.10)
 * How to compile "next" branch on Fedora 20: [Compile-on-Fedora-20](Compile-on-Fedora-20)
