@@ -75,7 +75,6 @@ sudo ln -s /opt/remmina_devel/freerdp/bin/xfreerdp /usr/local/bin/
 ```
 xfreerdp +clipboard /sound:rate:44100,channel:2 /v:hostname /u:username
 ```
-If you will get wrong colors on the remote desktop, the problem is due to a recent bug in freerdp. It will not be a problem for remmina. So you can continue.
 
 **10.** Now clone remmina repository, branch "next" to your devel dir:
 ```
