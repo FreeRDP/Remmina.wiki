@@ -20,7 +20,7 @@ sudo apt-get install remmina
 
 "next" branch: the future 1.2.0 version, which compiles with current freerdp master branch and will compile with freerdp 1.2 when released.
 
-"gtk2" branch: a remmina 1.1.1 version especially made compatible with GTK2, compiles with freerdp 1.1 stable
+"gtk2" branch: a special remmina 1.1.1 version compatible with GTK2, compiles with freerdp 1.1 stable
 
 ### REMMINA COMPILATION GUIDES ###
 
