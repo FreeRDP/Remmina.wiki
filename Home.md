@@ -16,9 +16,11 @@ sudo apt-get install remmina
 ## FOR DEVELOPERS, PACKAGERS AND TESTERS ##
 ### CURRENT STATUS ###
 
-"master" branch: the 1.1.1 stable version, which compiles with freerdp 1.1 stable
+"master" branch: the 1.1.2 stable version, which compiles with freerdp 1.1 stable
 
 "next" branch: the future 1.2.0 version, which compiles with current freerdp master branch and will compile with freerdp 1.2 when released.
+
+"gtk2" branch: a remmina 1.1.1 version especially made compatible with GTK2, compiles with freerdp 1.1 stable
 
 ### REMMINA COMPILATION GUIDES ###
 
