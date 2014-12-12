@@ -12,6 +12,7 @@ sudo apt-add-repository ppa:remmina-ppa-team/remmina-next
 sudo apt-get update
 sudo apt-get install remmina
 ```
+By default the SSH and SFTP plugins are installed. You can view a list of available plugins with `apt-cache search remmina-plugin`
 
 ## FOR DEVELOPERS, PACKAGERS AND TESTERS ##
 ### CURRENT STATUS ###
