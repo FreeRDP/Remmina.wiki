@@ -10,9 +10,9 @@ To install it, just copy and paste the following three lines on a terminal windo
 ```
 sudo apt-add-repository ppa:remmina-ppa-team/remmina-next
 sudo apt-get update
-sudo apt-get install remmina
+sudo apt-get install remmina remmina-plugin-rdp
 ```
-By default the SSH and SFTP plugins are installed. You can view a list of available plugins with `apt-cache search remmina-plugin`
+By default the RDP, SSH and SFTP plugins are installed. You can view a list of available plugins with `apt-cache search remmina-plugin`
 
 ## FOR DEVELOPERS, PACKAGERS AND TESTERS ##
 ### CURRENT STATUS ###
@@ -29,4 +29,5 @@ By default the SSH and SFTP plugins are installed. You can view a list of availa
 * How to compile "next" branch on Fedora 20: [Compile-on-Fedora-20](Compile-on-Fedora-20)
 * For Debian 7.6 you can use the Ubuntu guide, but you must disable SSH with -DWITH_LIBSSH=OFF when executing cmake. libssh provided with debian 7 (v 5.4) is older than the needed version 6.x.
 
-
+### Links ###
+We have also a website: http://freerdp.github.io/Remmina
