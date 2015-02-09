@@ -5,8 +5,8 @@ Debian 7 Wheezy (current Raspbian)|[3.4.2][gtk-wheezy]|[0.5.4][ssh-wheezy]|[0.9.
 Debian 8 Jessie|[3.14.5][gtk-jessie]|[0.6.3][ssh-jessie]|[0.9.9][vnc-jessie]
 Debian Sid|[3.14.5][gtk-sid]|[0.6.3][ssh-sid]|[0.9.9][vnc-sid]
 CentOS 7/RHEL 7|3.8|0.6.4|0.9.9
-Fedora 20|3.10.4|0.6.4|0.9.9
-Fedora 21|3.14.5|0.6.4|0.9.10
+Fedora 20|[3.10.4][gtk-fedora]|[0.6.4][ssh-fedora]|[0.9.9][vnc-fedora]
+Fedora 21|[3.14.5][gtk-fedora]|[0.6.4][ssh-fedora]|[0.9.10][vnc-fedora]
 Ubuntu 10.04 LTS (Lucid Lynx)|-|[0.4.2][ssh-lucid]|[0.9.7][vnc-lucid]
 Ubuntu 12.04 LTS (Precise Pangolin)|[3.4.2][gtk-precise]|[0.5.2][ssh-precise]|[0.9.8.2][vnc-precise]
 Ubuntu 14.04 LTS (Trusty Tahr)|[3.10.8][gtk-trusty]|[0.6.1][ssh-trusty]|[0.9.9][vnc-trusty]
@@ -22,6 +22,7 @@ Arch Linux|[3.14.8][gtk-arch]|[0.6.4][ssh-arch]|[0.9.10][vnc-arch]
 [gtk-utopic]: http://packages.ubuntu.com/utopic-updates/libgtk-3-0
 [gtk-vivid]: http://packages.ubuntu.com/vivid/libgtk-3-0
 [gtk-arch]: https://www.archlinux.org/packages/extra/i686/gtk3/
+[gtk-fedora]: https://admin.fedoraproject.org/pkgdb/package/gtk+/
 
 [ssh-wheezy]: https://packages.debian.org/wheezy/libssh-4
 [ssh-jessie]: https://packages.debian.org/jessie/libssh-4
@@ -32,6 +33,7 @@ Arch Linux|[3.14.8][gtk-arch]|[0.6.4][ssh-arch]|[0.9.10][vnc-arch]
 [ssh-utopic]: http://packages.ubuntu.com/utopic-updates/libssh-4
 [ssh-vivid]: http://packages.ubuntu.com/vivid/libssh-4
 [ssh-arch]: https://www.archlinux.org/packages/extra/i686/libssh/
+[ssh-fedora]: https://admin.fedoraproject.org/pkgdb/package/libssh/
 
 [vnc-wheezy]: https://packages.debian.org/wheezy/libvncserver0
 [vnc-jessie]: https://packages.debian.org/jessie/libvncserver0
@@ -42,3 +44,4 @@ Arch Linux|[3.14.8][gtk-arch]|[0.6.4][ssh-arch]|[0.9.10][vnc-arch]
 [vnc-utopic]: http://packages.ubuntu.com/utopic/libvncserver0
 [vnc-vivid]: http://packages.ubuntu.com/vivid/libvncserver0
 [vnc-arch]: https://www.archlinux.org/packages/extra/i686/libvncserver/
+[vnc-fedora]: https://admin.fedoraproject.org/pkgdb/package/libvncserver/
