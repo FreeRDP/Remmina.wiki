@@ -4,7 +4,9 @@ Distribution|GTK+3 version|libssh version|libvncserver version|
 Debian 7 Wheezy (current Raspbian)|[3.4.2][gtk-wheezy]|[0.5.4][ssh-wheezy]|[0.9.9][vnc-wheezy]
 Debian 8 Jessie|[3.14.5][gtk-jessie]|[0.6.3][ssh-jessie]|[0.9.9][vnc-jessie]
 Debian Sid|[3.14.5][gtk-sid]|[0.6.3][ssh-sid]|[0.9.9][vnc-sid]
-CentOS 7/RHEL 7|3.8|
+CentOS 7/RHEL 7|3.8|0.6.4|0.9.9
+Fedora 20|3.10.4|0.6.4|0.9.9
+Fedora 21|3.14.5|0.6.4|0.9.10
 Ubuntu 10.04 LTS (Lucid Lynx)|-|[0.4.2][ssh-lucid]|[0.9.7][vnc-lucid]
 Ubuntu 12.04 LTS (Precise Pangolin)|[3.4.2][gtk-precise]|[0.5.2][ssh-precise]|[0.9.8.2][vnc-precise]
 Ubuntu 14.04 LTS (Trusty Tahr)|[3.10.8][gtk-trusty]|[0.6.1][ssh-trusty]|[0.9.9][vnc-trusty]
