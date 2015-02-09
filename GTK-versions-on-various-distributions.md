@@ -8,5 +8,5 @@ CentOS 7/RHEL 7|3.8
 -|
 Ubuntu 12.04 LTS (Precise Pangolin)|
 Ubuntu 14.04 LTS (Trusty Tahr)|
-Ubuntu 14.10 (Utopic Unicorn)|3.12
+Ubuntu 14.10 (Utopic Unicorn)|3.12|0.6.3-2ubuntu1|0.9.9+dfsg-6ubuntu1
 Ubuntu 15.04 (Vivid Vervet)|
