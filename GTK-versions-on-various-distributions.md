@@ -22,7 +22,7 @@ Arch Linux|[3.14.8][gtk-arch]|[0.6.4][ssh-arch]|[0.9.10][vnc-arch]
 [gtk-utopic]: http://packages.ubuntu.com/utopic-updates/libgtk-3-0
 [gtk-vivid]: http://packages.ubuntu.com/vivid/libgtk-3-0
 [gtk-arch]: https://www.archlinux.org/packages/extra/i686/gtk3/
-[gtk-fedora]: https://apps.fedoraproject.org/pkgdb/package/gtk3/
+[gtk-fedora]: https://apps.fedoraproject.org/packages/gtk3
 
 [ssh-wheezy]: https://packages.debian.org/wheezy/libssh-4
 [ssh-jessie]: https://packages.debian.org/jessie/libssh-4
@@ -33,7 +33,7 @@ Arch Linux|[3.14.8][gtk-arch]|[0.6.4][ssh-arch]|[0.9.10][vnc-arch]
 [ssh-utopic]: http://packages.ubuntu.com/utopic-updates/libssh-4
 [ssh-vivid]: http://packages.ubuntu.com/vivid/libssh-4
 [ssh-arch]: https://www.archlinux.org/packages/extra/i686/libssh/
-[ssh-fedora]: https://apps.fedoraproject.org/pkgdb/package/libssh/
+[ssh-fedora]: https://apps.fedoraproject.org/packages/libssh
 
 [vnc-wheezy]: https://packages.debian.org/wheezy/libvncserver0
 [vnc-jessie]: https://packages.debian.org/jessie/libvncserver0
@@ -44,4 +44,4 @@ Arch Linux|[3.14.8][gtk-arch]|[0.6.4][ssh-arch]|[0.9.10][vnc-arch]
 [vnc-utopic]: http://packages.ubuntu.com/utopic/libvncserver0
 [vnc-vivid]: http://packages.ubuntu.com/vivid/libvncserver0
 [vnc-arch]: https://www.archlinux.org/packages/extra/i686/libvncserver/
-[vnc-fedora]: https://apps.fedoraproject.org/pkgdb/package/libvncserver/
+[vnc-fedora]: https://apps.fedoraproject.org/packages/libvncserver
