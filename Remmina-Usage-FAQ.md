@@ -13,6 +13,6 @@ It will be created automatically with `0700` permissions.
 4. **The "Quality settings" in Remmina preferences -> RDP is not saving the default quality setting.**  
 **A:** This is a quality profile editor, not a quality chooser. See issue #521
 
-**I'm unable to escape from VMware vSphere client console pressing Ctrl+Alt.**  
+5. **I'm unable to escape from VMware vSphere client console pressing Ctrl+Alt.**  
 **A:** You are probably pushing the Ctrl key on the right side of the keyboard. That key is reserved as Remmina Host key. Use the left Ctrl key or change the host key in the Remmina global settings.
 
