@@ -16,3 +16,6 @@ It will be created automatically with `0700` permissions.
 5. **I'm unable to escape from VMware vSphere client console pressing Ctrl+Alt.**  
 **A:** You are probably pushing the Ctrl key on the right side of the keyboard. That key is reserved as Remmina Host key. Use the left Ctrl key or change the host key in the Remmina global settings.
 
+6. **Under Gnome Shell the Remmina systray menu is hidden in the hidden notification area**
+Install this [AppIndicator Support Gnome Shell Extension](https://extensions.gnome.org/extension/615/appindicator-support/) to see the systray menu in a more confortable place.
+
