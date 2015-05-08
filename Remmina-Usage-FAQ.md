@@ -17,5 +17,5 @@ It will be created automatically with `0700` permissions.
 **A:** You are probably pushing the Ctrl key on the right side of the keyboard. That key is reserved as Remmina Host key. Use the left Ctrl key or change the host key in the Remmina global settings.
 
 6. **Under Gnome Shell the Remmina systray menu is hidden in the hidden notification area**  
-**A:**Install this [AppIndicator Support Gnome Shell Extension](https://extensions.gnome.org/extension/615/appindicator-support/) to see the systray menu in a more confortable place.
+**A:** Install this [AppIndicator Support Gnome Shell Extension](https://extensions.gnome.org/extension/615/appindicator-support/) to see the systray menu in a more confortable place.
 
