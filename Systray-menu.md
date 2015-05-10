@@ -12,6 +12,9 @@ So, for each one of the supported desktop environment, we must answer two questi
 Q1: where do we put the remmina systray menu, and which API do we use for it ?
 Q2: does this place also allow the user to raise a hidden window via gtk_window_present() ?
 
+### References
+* [freedesktop.org system tray spec](http://www.freedesktop.org/wiki/Specifications/systemtray-spec/)
+
 # The desktop environments
 ### Unity
 In Ubuntu's Unity, we currently do not use GtkStatusIcon, but libappindicator. This almost works, but when the remmina windows are not on the top, we are unable to present its windows to users. This is explained in [issue #542](https://github.com/FreeRDP/Remmina/issues/542) and is a problem of the window manager which prevents gtk_window_present() to stealing focus to other applications.
