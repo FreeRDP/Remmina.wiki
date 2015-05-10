@@ -9,7 +9,7 @@ Read this discussion https://trac.transmissionbt.com/ticket/3685 for the same pr
 And we also cannot use gtk_window_present() from a systray menu, see [issue #542](https://github.com/FreeRDP/Remmina/issues/542).
 
 So, for each one of the supported desktop environment, we must answer two questions:
-Q1: where do we put the remmina systray menu, and which API do we use for it ?
+Q1: where do we put the remmina systray menu, and which API do we use for it ?  
 Q2: does this place also allow the user to raise a hidden window via gtk_window_present() ?
 
 ### References
