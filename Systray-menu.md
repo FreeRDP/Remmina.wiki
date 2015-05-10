@@ -1,7 +1,7 @@
 # Systray menu
 Currently there is not a common way to create a systray menu compatible with all desktops.
 
-[GtkStatusIcon](https://developer.gnome.org/gtk3/stable/GtkStatusIcon.html) has been deprecated in GTK 3.14, and it really was never meant to have menus. It was created as a way to send notifications to the user.
+[GtkStatusIcon](https://developer.gnome.org/gtk3/stable/GtkStatusIcon.html) has been deprecated in GTK 3.14.
 So we must move to something else. This "something else" is unfortunately different from desktop environment to desktop environment.
 
 Read this discussion https://trac.transmissionbt.com/ticket/3685 for the same problem on Transmission client.
