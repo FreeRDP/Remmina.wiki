@@ -21,10 +21,11 @@ Compatibility with gtk_window_present() must be tested.
 ### Gnome Shell
 For Gnome Shell we have only the option of [Notification Icons](https://wiki.gnome.org/Projects/GnomeShell/CheatSheet). To be tested, and checked for gtk_window_present().
 
-In **KDE** ???
+### KDE
+In KDE ???
 
-In **XFCE** ???
+### XFCE
+In XFCE ???
 
-In **LXDE** ???
-
-
+### LXDE
+In LXDE ???
