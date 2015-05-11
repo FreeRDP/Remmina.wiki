@@ -14,12 +14,15 @@ Q2: does this place also allow the user to raise a hidden window via gtk_window_
 
 ### References
 * [freedesktop.org system tray spec](http://www.freedesktop.org/wiki/Specifications/systemtray-spec/)
+* [Libunity source code](http://bazaar.launchpad.net/~unity-team/libunity/trunk/files), written in vala.
 
 # The desktop environments
 ### Unity
 In Ubuntu's Unity, we currently do not use GtkStatusIcon, but libappindicator. This almost works, but when the remmina windows are not on the top, we are unable to present its windows to users. This is explained in [issue #542](https://github.com/FreeRDP/Remmina/issues/542) and it's a problem of the window manager which prevents gtk_window_present() to stealing focus to other applications.
 We could use DBusMenu and the [Launcher API](https://wiki.ubuntu.com/Unity/LauncherAPI) to move all the current remmina systray menu into Unity Launcher icon as **dynamic quicklist entries**.
 Compatibility with gtk_window_present() must be tested.
+
+
 
 ### Gnome Shell
 In Gnome Shell we have the only option of [Notification Icons](https://wiki.gnome.org/Projects/GnomeShell/CheatSheet). To be tested, and checked for gtk_window_present().
