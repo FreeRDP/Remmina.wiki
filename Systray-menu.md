@@ -22,7 +22,7 @@ We could use DBusMenu and the [Launcher API](https://wiki.ubuntu.com/Unity/Launc
 Compatibility with gtk_window_present() must be tested.
 
 ### Gnome Shell
-For Gnome Shell we have the only option of [Notification Icons](https://wiki.gnome.org/Projects/GnomeShell/CheatSheet). To be tested, and checked for gtk_window_present().
+In Gnome Shell we have the only option of [Notification Icons](https://wiki.gnome.org/Projects/GnomeShell/CheatSheet). To be tested, and checked for gtk_window_present().
 
 ### KDE
 In KDE ???
