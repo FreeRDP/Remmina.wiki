@@ -1,12 +1,12 @@
 # Systray menu
 Currently there is not a common way to create a systray menu compatible with all desktops.
 
-[GtkStatusIcon](https://developer.gnome.org/gtk3/stable/GtkStatusIcon.html) has been deprecated in GTK 3.14.
-So we must move to something else. This "something else" is unfortunately different from desktop environment to desktop environment.
+[GtkStatusIcon](https://developer.gnome.org/gtk3/stable/GtkStatusIcon.html) has been deprecated since GTK 3.14.
+So we must move to something else. Unfortunately, this "something else" is different from a desktop environment to another.
 
-Read this discussion https://trac.transmissionbt.com/ticket/3685 for the same problem on Transmission client.
+E.g.: read this discussion https://trac.transmissionbt.com/ticket/3685 for the same problem on Transmission client.
 
-And we also cannot use gtk_window_present() from a systray menu, see [issue #542](https://github.com/FreeRDP/Remmina/issues/542).
+Yet, we cannot use gtk_window_present() from a systray menu, see [issue #542](https://github.com/FreeRDP/Remmina/issues/542).
 
 So, for each one of the supported desktop environment, we must answer two questions:
 Q1: where do we put the remmina systray menu, and which API do we use for it ?  
@@ -17,12 +17,12 @@ Q2: does this place also allow the user to raise a hidden window via gtk_window_
 
 # The desktop environments
 ### Unity
-In Ubuntu's Unity, we currently do not use GtkStatusIcon, but libappindicator. This almost works, but when the remmina windows are not on the top, we are unable to present its windows to users. This is explained in [issue #542](https://github.com/FreeRDP/Remmina/issues/542) and is a problem of the window manager which prevents gtk_window_present() to stealing focus to other applications.
+In Ubuntu's Unity, we currently do not use GtkStatusIcon, but libappindicator. This almost works, but when the remmina windows are not on the top, we are unable to present its windows to users. This is explained in [issue #542](https://github.com/FreeRDP/Remmina/issues/542) and it's a problem of the window manager which prevents gtk_window_present() to stealing focus to other applications.
 We could use DBusMenu and the [Launcher API](https://wiki.ubuntu.com/Unity/LauncherAPI) to move all the current remmina systray menu into Unity Launcher icon.
 Compatibility with gtk_window_present() must be tested.
 
 ### Gnome Shell
-For Gnome Shell we have only the option of [Notification Icons](https://wiki.gnome.org/Projects/GnomeShell/CheatSheet). To be tested, and checked for gtk_window_present().
+For Gnome Shell we have the only option of [Notification Icons](https://wiki.gnome.org/Projects/GnomeShell/CheatSheet). To be tested, and checked for gtk_window_present().
 
 ### KDE
 In KDE ???
