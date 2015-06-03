@@ -22,13 +22,11 @@ In Ubuntu's Unity, we currently do not use GtkStatusIcon, but libappindicator. T
 We could use DBusMenu and the [Launcher API](https://wiki.ubuntu.com/Unity/LauncherAPI) to move all the current remmina systray menu into Unity Launcher icon as **dynamic quicklist entries**.
 Compatibility with gtk_window_present() must be tested.
 
-
-
 ### Gnome Shell
-In Gnome Shell we have the only option of [Notification Icons](https://wiki.gnome.org/Projects/GnomeShell/CheatSheet). To be tested, and checked for gtk_window_present().
+Some functions of the [Shell](https://developer.gnome.org/shell/stable/) for ShellTrayIcon should help for the icon (but no menu support ???). For correctly placing a menu, we can take a look to [Gnome Shell Extension Appindicator source code](https://github.com/rgcjonas/gnome-shell-extension-appindicator)
 
 ### KDE
-In KDE ???
+In KDE [KStatusNotifierItem](http://api.kde.org/frameworks-api/frameworks5-apidocs/knotifications/html/classKStatusNotifierItem.html)
 
 ### XFCE
 In XFCE ???
