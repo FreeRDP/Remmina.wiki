@@ -23,7 +23,7 @@ We could use DBusMenu and the [Launcher API](https://wiki.ubuntu.com/Unity/Launc
 Compatibility with gtk_window_present() must be tested.
 
 ### Gnome Shell
-Some functions of the [Shell](https://developer.gnome.org/shell/stable/) for ShellTrayIcon should help for the icon (but no menu support ???). For correctly placing a menu, we can take a look to [Gnome Shell Extension Appindicator source code](https://github.com/rgcjonas/gnome-shell-extension-appindicator)
+Some functions of the [Shell](https://developer.gnome.org/shell/stable/) for ShellTrayIcon object should help for the icon (but no menu support ???). For correctly placing a menu, we can take a look to [Gnome Shell Extension Appindicator source code](https://github.com/rgcjonas/gnome-shell-extension-appindicator)
 
 ### KDE
 In KDE [KStatusNotifierItem](http://api.kde.org/frameworks-api/frameworks5-apidocs/knotifications/html/classKStatusNotifierItem.html)
