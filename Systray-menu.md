@@ -4,7 +4,7 @@ Currently there is not a common way to create a systray menu compatible with all
 [GtkStatusIcon](https://developer.gnome.org/gtk3/stable/GtkStatusIcon.html) has been deprecated since GTK 3.14.
 So we must move to something else. Unfortunately, this "something else" is different from a desktop environment to another.
 
-E.g.: read this discussion https://trac.transmissionbt.com/ticket/3685 for the same problem on Transmission client.
+E.g.: read [this discussion](https://trac.transmissionbt.com/ticket/3685) for the same problem on Transmission client.
 
 Yet, we cannot use gtk_window_present() from a systray menu, see [issue #542](https://github.com/FreeRDP/Remmina/issues/542).
 
@@ -37,3 +37,8 @@ In LXDE ???
 ### MATE
 In MATE ???
 
+### EXTERNAL SOURCES ###
+
+* [Proper implementation of system tray icons via libappindicator/StatusNotifierItem](https://code.google.com/p/chromium/issues/detail?id=419673) 
+* [Updated Tray to use libappindicator in Linux](https://github.com/nwjs/nw.js/pull/2327) Discussion that propose the same Google Chrome fix.
+   
