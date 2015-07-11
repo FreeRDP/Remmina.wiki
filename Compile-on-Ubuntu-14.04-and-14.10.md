@@ -54,7 +54,7 @@ make && sudo make install
 ```
 **7.** Make your system dynamic loader aware of the new libraries you installed. For Ubuntu x64:
 ```
-echo /opt/remmina_devel/freerdp/lib/x86_64-linux-gnu/ | sudo tee /etc/ld.so.conf.d/freerdp_devel.conf > /dev/null
+echo /opt/remmina_devel/freerdp/lib | sudo tee /etc/ld.so.conf.d/freerdp_devel.conf > /dev/null
 sudo ldconfig
 ```
 For ubuntu 32 bit you have to change the path of the source lib folder in the first line.
