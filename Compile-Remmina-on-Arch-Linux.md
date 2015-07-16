@@ -33,7 +33,7 @@ pacman -Rs remmina freerdp
 mkdir ~/remmina_devel
 cd ~/remmina_devel
 ```
-```
+
 **4.** Download the latest source code of FreeRDP from its master branch
 ```
 git clone https://github.com/FreeRDP/FreeRDP.git
