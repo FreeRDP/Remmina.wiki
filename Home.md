@@ -10,7 +10,7 @@ To install it, just copy and paste the following three lines on a terminal windo
 ```
 sudo apt-add-repository ppa:remmina-ppa-team/remmina-next
 sudo apt-get update
-sudo apt-get install remmina remmina-plugin-rdp
+sudo apt-get install remmina remmina-plugin-rdp libfreerdp-plugins-standard
 ```
 By default the RDP, SSH and SFTP plugins are installed. You can view a list of available plugins with `apt-cache search remmina-plugin`
 
