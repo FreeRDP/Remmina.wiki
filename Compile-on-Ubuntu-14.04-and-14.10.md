@@ -14,7 +14,8 @@ You will also find the uninstall instructions at the bottom of this page.
 * Update Oct 15 2014: addedd -DWITH_CUPS=on -DWITH_WAYLAND=off to freerdp parameters
 * Update Oct 23 2014: tested on ubuntu 14.10
 * Update Oct 29 2014: tested on Mine 17.2 (based on Ubuntu 14.04)
-  * Found a load of install issued on step 1, changed recommendation from apt-get to aptitude as it reports issues far more lucidly and they all boil down to my having later versions of packages these depend on.
+* Update Oct 29 2015: Found a load of install issued on step 1, changed recommendation from apt-get to aptitude as it reports issues far more lucidly and they all boil down to my having later versions of packages these depend on.
+* Update Nov 23 2015: Added libsecret-1-dev to packages to be installed
 
 **1.** Install all packages required to build freerdp and remmina:
 ```
@@ -25,7 +26,7 @@ sudo aptitude install build-essential git-core cmake libssl-dev libx11-dev libxe
   libavcodec-dev libxtst-dev libgtk-3-dev libgcrypt11-dev libssh-dev libpulse-dev \
   libvte-2.90-dev libxkbfile-dev libfreerdp-dev libtelepathy-glib-dev libjpeg-dev \
   libgnutls-dev libgnome-keyring-dev libavahi-ui-gtk3-dev libvncserver-dev \
-  libappindicator3-dev intltool
+  libappindicator3-dev intltool libsecret-1-dev
 ```
 **2.** Remove freerdp-x11 package and all packages containing the string remmina in the package name.
 ```
