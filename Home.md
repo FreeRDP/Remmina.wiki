@@ -32,4 +32,4 @@ Here, on github, we have three official branches:
 * For Debian 7.6 you can use the Ubuntu guide, but you must disable SSH with -DWITH_LIBSSH=OFF when executing cmake. libssh provided with debian 7 (v 5.4) is older than the needed version 6.x.
 
 ### Links ###
-We have also a website: http://freerdp.github.io/Remmina
+We have also a website: http://www.remmina.org
