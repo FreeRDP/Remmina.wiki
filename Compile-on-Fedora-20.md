@@ -27,7 +27,7 @@ sudo yum install gcc gcc-c++ cmake openssl-devel libX11-devel libXext-devel \
   pulseaudio-libs-devel git libssh-devel libXi-devel libXtst-devel xmlto gstreamer1-devel \
   libXrandr-devel gstreamer1-plugins-base-devel 
 ```
-and then install pachages for remmina
+and then install packages for remmina
 ```
 sudo yum install gtk3-devel libgcrypt-devel libssh-devel libxkbfile-devel openjpeg2-devel \
  gnutls-devel libgnome-keyring-devel avahi-ui-devel avahi-ui-gtk3 \
