@@ -16,6 +16,7 @@ You will also find the uninstall instructions at the bottom of this page.
 * Update Oct 29 2014: tested on Mine 17.2 (based on Ubuntu 14.04)
 * Update Oct 29 2015: Found a load of install issued on step 1, changed recommendation from apt-get to aptitude as it reports issues far more lucidly and they all boil down to my having later versions of packages these depend on.
 * Update Nov 23 2015: Added libsecret-1-dev to packages to be installed
+* Update Jan 16 2016: Added libsystemd-dev
 
 **1.** Install all packages required to build freerdp and remmina:
 ```
@@ -27,6 +28,10 @@ sudo aptitude install build-essential git-core cmake libssl-dev libx11-dev libxe
   libvte-2.90-dev libxkbfile-dev libfreerdp-dev libtelepathy-glib-dev libjpeg-dev \
   libgnutls-dev libgnome-keyring-dev libavahi-ui-gtk3-dev libvncserver-dev \
   libappindicator3-dev intltool libsecret-1-dev
+```
+And try also to install libsystemd-dev (available only in newer ubuntu)
+```
+sudo aptitude install libsystemd-dev
 ```
 **2.** Remove freerdp-x11 package and all packages containing the string remmina in the package name.
 ```
