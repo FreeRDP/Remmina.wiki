@@ -17,6 +17,7 @@ You will also find the uninstall instructions at the bottom of this page.
 * Update Oct 29 2015: Found a load of install issued on step 1, changed recommendation from apt-get to aptitude as it reports issues far more lucidly and they all boil down to my having later versions of packages these depend on.
 * Update Nov 23 2015: Added libsecret-1-dev to packages to be installed
 * Update Jan 16 2016: Added libsystemd-dev
+* Update Jan 23 2016: Added libwebkit2gtk-3.0-dev
 
 **1.** Install all packages required to build freerdp and remmina:
 ```
