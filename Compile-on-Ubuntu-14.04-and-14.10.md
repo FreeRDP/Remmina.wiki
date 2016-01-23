@@ -27,7 +27,7 @@ sudo aptitude install build-essential git-core cmake libssl-dev libx11-dev libxe
   libavcodec-dev libxtst-dev libgtk-3-dev libgcrypt11-dev libssh-dev libpulse-dev \
   libvte-2.90-dev libxkbfile-dev libfreerdp-dev libtelepathy-glib-dev libjpeg-dev \
   libgnutls-dev libgnome-keyring-dev libavahi-ui-gtk3-dev libvncserver-dev \
-  libappindicator3-dev intltool libsecret-1-dev
+  libappindicator3-dev intltool libsecret-1-dev libwebkit2gtk-3.0-dev
 ```
 And try also to install libsystemd-dev (available only in newer ubuntu)
 ```
