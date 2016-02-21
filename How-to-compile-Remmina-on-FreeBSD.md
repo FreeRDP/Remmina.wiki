@@ -49,11 +49,15 @@ xfreerdp +clipboard /sound:rate:44100,channel:2 /v:hostname /u:username
 ## How to compile Remmina
 1. Install Remmina dependencies.
 ```
-pkg install avahi-gtk3 gtk3 libgcrypt webkit2-gtk3 webkit-gtk3 gnutls avahi vte3-290 vte3 telepathy-glib libSM openjpeg
+pkg install avahi-gtk3 gtk3 libgcrypt webkit2-gtk3 webkit-gtk3 gnutls avahi vte3-290 vte3 telepathy-glib libSM openjpeg libvncserver
 ```
 2. Clone Remmina
 ```
 cd ~/remmina_devel
 git clone https://github.com/FreeRDP/Remmina.git -b next
 ```
-
+3. Configure compile settings
+```
+cd Remmina
+cmake -DCMAKE_BUILD_TYPE=Debug -DWITH_APPINDICATOR=OFF  -DCMAKE_INSTALL_PREFIX:PATH=/opt/remmina_devel/remmina -DCMAKE_PREFIX_PATH=/opt/remmina_devel/freerdp --build=build .
+```
