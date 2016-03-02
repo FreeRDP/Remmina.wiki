@@ -27,10 +27,12 @@ cd FreeRDP
 cmake -DCMAKE_BUILD_TYPE=Debug -DWITH_SSE2=ON -DWITH_PULSE=ON -DWITH_CUPS=on -DWITH_WAYLAND=off -DCMAKE_INSTALL_PREFIX:PATH=/opt/remmina_devel/freerdp .
 ```
 **4.** Compile and install
+
 ```
 make && sudo make install
 ```
 **6.** Link the xfreerdp executable
+
 If you use Gnome, you probably have FreerDP installed under /usr/local. Gnome needs vinagre that needs FreerDP, so you won't be able to remove FreeRDP, that shouldn't be an issue as we installed the git version under /opt... But keep this in mind if you'll have troubles.
 If you don't have Gnome, you can link xfreerdp under /usr/local/bin
 ```
