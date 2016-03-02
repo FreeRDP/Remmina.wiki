@@ -12,60 +12,60 @@ Follow the next procedure to install FreerDPP
 pkg install cmake cmake-modules gccmakedep libressl libX11 libXext libXinerama libXcursor libXdamage libXv libxkbfile alsa-lib cups ffmpeg pulseaudio libssh libXi libXtst libXrandr xmlto gstreamer1 gstreamer1-plugins
 ```
 ### Get FreeRDP code in you development environment
-1. Prepare your dev environment
+**1.** Prepare your dev environment
 ```
 mkdir ~/remmina_devel
 cd ~/remmina_devel
 ```
-2. Get the source code
+**2.** Get the source code
 ```
 git clone https://github.com/FreeRDP/FreeRDP.git
 cd FreeRDP
 ```
-3. Configure FreeRDP
+**3.** Configure FreeRDP
 ```
 cmake -DCMAKE_BUILD_TYPE=Debug -DWITH_SSE2=ON -DWITH_PULSE=ON -DWITH_CUPS=on -DWITH_WAYLAND=off -DCMAKE_INSTALL_PREFIX:PATH=/opt/remmina_devel/freerdp .
 ```
-4. Compile and install
+**4.** Compile and install
 ```
 make && sudo make install
 ```
-5. dynamic linker config
+**5.** dynamic linker config
 ```
 echo /opt/remmina_devel/freerdp/lib | tee /etc/ld.so.conf > /dev/null
 ldconfig
 /etc/rc.d/ldconfig restart
 ```
-6. Link the xfreerdp executable
+**6.** Link the xfreerdp executable
 If you use Gnome, you probably have FreerDP installed under /usr/local. Gnome needs vinagre that needs FreerDP, so you won't be able to remove FreeRDP, that shouldn't be an issue as we installed the git version under /opt... But keep this in mind if you'll have troubles.
 If you don't have Gnome, you can link xfreerdp under /usr/local/bin
 ```
 sudo ln -s /opt/remmina_devel/freerdp/bin/xfreerdp /usr/local/bin/
 ```
-7. Test xfreerdp
+**7.** Test xfreerdp
 ```
 xfreerdp +clipboard /sound:rate:44100,channel:2 /v:hostname /u:username
 ```
 ## How to compile Remmina
-1. Install Remmina dependencies.
+**1.** Install Remmina dependencies.
 ```
 pkg install avahi-gtk3 gtk3 libgcrypt webkit2-gtk3 webkit-gtk3 gnutls avahi vte3-290 vte3 telepathy-glib libSM openjpeg libvncserver
 ```
-2. Clone Remmina
+**2.** Clone Remmina
 ```
 cd ~/remmina_devel
 git clone https://github.com/FreeRDP/Remmina.git -b next
 ```
-3. Configure compile settings
+**3.** Configure compile settings
 ```
 cd Remmina
 cmake -DCMAKE_BUILD_TYPE=Debug -DWITH_APPINDICATOR=OFF -DWITH_TELEPATHY=off -DCMAKE_INSTALL_PREFIX:PATH=/opt/remmina_devel/remmina -DCMAKE_PREFIX_PATH=/opt/remmina_devel/freerdp --build=build .
 ```
-4. Compile remmina and install it
+**4.** Compile remmina and install it
 ```
 make && make install
 ```
-5. Run Remmina
+**5.** Run Remmina
 ```
 /opt/remmina_devel/remmina/bin/remmina
 ```
