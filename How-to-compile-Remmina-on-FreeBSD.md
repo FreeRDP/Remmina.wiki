@@ -31,6 +31,15 @@ cmake -DCMAKE_BUILD_TYPE=Debug -DWITH_SSE2=ON -DWITH_PULSE=ON -DWITH_CUPS=on -DW
 ```
 make && sudo make install
 ```
+**5.** Add the freerdp library path to ldconfig
+Edit the file `/etc/ld-elf.so.conf`, create it if it does not exits. A add the line
+```
+/opt/remmina_devel/freerdp/lib/
+```
+And then restart ldconfig with
+```
+service ldconfig restart
+```
 **6.** Link the xfreerdp executable
 
 If you use Gnome, you probably have FreerDP installed under /usr/local. Gnome needs vinagre that needs FreerDP, so you won't be able to remove FreeRDP, that shouldn't be an issue as we installed the git version under /opt... But keep this in mind if you'll have troubles.
