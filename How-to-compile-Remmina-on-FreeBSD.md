@@ -55,7 +55,7 @@ git clone https://github.com/FreeRDP/Remmina.git -b next
 **3.** Configure compile settings
 ```
 cd Remmina
-cmake -DCMAKE_BUILD_TYPE=Debug -DWITH_APPINDICATOR=OFF -DWITH_TELEPATHY=off -DCMAKE_INSTALL_PREFIX:PATH=/opt/remmina_devel/remmina -DCMAKE_PREFIX_PATH=/opt/remmina_devel/freerdp --build=build .
+cmake -DCMAKE_BUILD_TYPE=Debug -DWITH_APPINDICATOR=OFF -DCMAKE_INSTALL_PREFIX:PATH=/opt/remmina_devel/remmina -DCMAKE_PREFIX_PATH=/opt/remmina_devel/freerdp --build=build .
 ```
 **4.** Compile remmina and install it
 ```
