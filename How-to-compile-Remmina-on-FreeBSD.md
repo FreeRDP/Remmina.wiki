@@ -9,7 +9,7 @@ Follow the next procedure to install FreerDPP
 ### Install FreeRDP dependencies
 
 ```sh
-pkg install cmake cmake-modules gccmakedep libressl-devel libX11 libXext libXinerama libXcursor libXdamage libXv libxkbfile alsa-lib cups ffmpeg pulseaudio libssh libXi libXtst libXrandr xmlto gstreamer1 gstreamer1-plugins
+pkg install cmake cmake-modules gccmakedep libressl libX11 libXext libXinerama libXcursor libXdamage libXv libxkbfile alsa-lib cups ffmpeg pulseaudio libssh libXi libXtst libXrandr xmlto gstreamer1 gstreamer1-plugins
 ```
 ### Get FreeRDP code in you development environment
 1. Prepare your dev environment
@@ -59,5 +59,13 @@ git clone https://github.com/FreeRDP/Remmina.git -b next
 3. Configure compile settings
 ```
 cd Remmina
-cmake -DCMAKE_BUILD_TYPE=Debug -DWITH_APPINDICATOR=OFF  -DCMAKE_INSTALL_PREFIX:PATH=/opt/remmina_devel/remmina -DCMAKE_PREFIX_PATH=/opt/remmina_devel/freerdp --build=build .
+cmake -DCMAKE_BUILD_TYPE=Debug -DWITH_APPINDICATOR=OFF -DWITH_TELEPATHY=off -DCMAKE_INSTALL_PREFIX:PATH=/opt/remmina_devel/remmina -DCMAKE_PREFIX_PATH=/opt/remmina_devel/freerdp --build=build .
+```
+4. Compile remmina and install it
+```
+make && make install
+```
+5. Run Remmina
+```
+/opt/remmina_devel/remmina/bin/remmina
 ```
