@@ -3,7 +3,7 @@ Distribution|GTK+3 version|libssh version|libvncserver version|
 ---|---:|---:|---:
 Debian 7 Wheezy (current Raspbian)|[3.4.2][gtk-wheezy]|[0.5.4][ssh-wheezy]|[0.9.9][vnc-wheezy]
 Debian 8 Jessie|[3.14.5][gtk-jessie]|[0.6.3][ssh-jessie]|[0.9.9][vnc-jessie]
-Debian Sid|[3.14.5][gtk-sid]|[0.6.3][ssh-sid]|[0.9.9][vnc-sid]
+Debian Sid|[3.18.8][gtk-sid]|[0.6.3][ssh-sid]|[0.9.9][vnc-sid]
 CentOS 7/RHEL 7|3.8|0.6.4|0.9.9
 Fedora 20|[3.10.9][gtk-fedora]|[0.6.4][ssh-fedora]|[0.9.9][vnc-fedora]
 Fedora 21|[3.14.8][gtk-fedora]|[0.6.4][ssh-fedora]|[0.9.10][vnc-fedora]
