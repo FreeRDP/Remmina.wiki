@@ -18,6 +18,7 @@ You will also find the uninstall instructions at the bottom of this page.
 * Update Nov 23 2015: Added libsecret-1-dev to packages to be installed
 * Update Jan 16 2016: Added libsystemd-dev
 * Update Jan 23 2016: Added libwebkit2gtk-3.0-dev
+* Update Mar 12 2016: Added apt-get remove of some freerdp packages installed from the PPA
 
 **1.** Install all packages required to build freerdp and remmina:
 ```
@@ -39,6 +40,7 @@ sudo aptitude install libsystemd-dev
 sudo apt-get --purge remove freerdp-x11 \
  remmina remmina-common remmina-plugin-rdp remmina-plugin-vnc remmina-plugin-gnome \
  remmina-plugin-nx remmina-plugin-telepathy remmina-plugin-xdmcp
+sudo apt-get --purge remove libfreerdp-dev libfreerdp-plugins-standard libfreerdp1
 ```
 
 **3.** Create a new directory for development in your home directory, and cd into it
