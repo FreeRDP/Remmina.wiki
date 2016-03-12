@@ -1,6 +1,6 @@
-# Quick and dirty guide for compiling remmina on ubuntu 14.04 and 14.10
+# Quick and dirty guide for compiling remmina on ubuntu 14.04
 
-These are instructions for people or software developers who want to contribute to the latest version of Remmina on Ubuntu 14.04 and Ubuntu 14.10.
+These are instructions for people or software developers who want to contribute to the latest version of Remmina on Ubuntu 14.04.
 
 If you are an end user and you want to install the latest version of remmina, please use the "Remmina Team Ubuntu PPA - next branch", as explained on the [homepage of the wiki](https://github.com/FreeRDP/Remmina/wiki).
 
@@ -18,7 +18,7 @@ You will also find the uninstall instructions at the bottom of this page.
 * Update Nov 23 2015: Added libsecret-1-dev to packages to be installed
 * Update Jan 16 2016: Added libsystemd-dev
 * Update Jan 23 2016: Added libwebkit2gtk-3.0-dev
-* Update Mar 12 2016: Added apt-get remove of some freerdp packages installed from the PPA
+* Update Mar 12 2016: Added apt-get remove of some freerdp packages installed from the PPA, removed ubuntu 14.10
 
 **1.** Install all packages required to build freerdp and remmina:
 ```
