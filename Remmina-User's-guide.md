@@ -35,6 +35,7 @@ Only RDP, SSH, VNC and NX are supported in the quick connect.
 ![Remmina New Profile screenshot](http://www.remmina.org/images/Remmina_newprofile.png)
 2. Enter your server connection details
 ![New VNC Profile](http://www.remmina.org/images/Remmina_newvncprofile.png)
+
 - You can ask Remmina to execute commands before and after the connection
 - If you use Avahi, you can search available hosts as highlighted
 - You can group different connections.
