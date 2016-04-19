@@ -10,6 +10,7 @@ You will also find the uninstall instructions at the bottom of this page.
 
 **Changelog**
 * Initial write: Mar 30 2016.
+* Apr 19 2016: added apt-get remove for libwinpr and other packages
 
 **1.** Install all packages required to build freerdp and remmina:
 ```
