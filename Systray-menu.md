@@ -27,6 +27,7 @@ Compatibility with gtk_window_present() must be tested.
 
 ### Gnome Shell
 Some functions of the [Shell](https://developer.gnome.org/shell/stable/) for ShellTrayIcon object should help for the icon (but no menu support ???). For correctly placing a menu, we can take a look to [Gnome Shell Extension Appindicator source code](https://github.com/rgcjonas/gnome-shell-extension-appindicator)
+Currently Remmina detects Gnome Shell and, if detected, no Systray Menu will be used. We did this because Gnome Shells hides all deprecated GtkStatusIcons in a hidden place below the screen, and the user is unable to undestand when remmina is running.
 
 ### KDE
 In KDE [KStatusNotifierItem](http://api.kde.org/frameworks-api/frameworks5-apidocs/knotifications/html/classKStatusNotifierItem.html)
