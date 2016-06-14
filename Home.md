@@ -12,6 +12,10 @@ sudo apt-add-repository ppa:remmina-ppa-team/remmina-next
 sudo apt-get update
 sudo apt-get install remmina remmina-plugin-rdp libfreerdp-plugins-standard
 ```
+Don't forget to exit/kill al your running version of remmina. The best way to do it is to **reboot** your PC. Or, if you cannot reboot, kill all running remmina with
+```
+sudo killall remmina
+```
 By default the RDP, SSH and SFTP plugins are installed. You can view a list of available plugins with `apt-cache search remmina-plugin`
 
 ## FOR DEVELOPERS, PACKAGERS AND TESTERS ##
