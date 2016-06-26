@@ -9,7 +9,7 @@ Follow the next procedure to install FreerDPP
 ### Install FreeRDP dependencies
 
 ```sh
-pkg install cmake cmake-modules gccmakedep pkgconf libX11 libXext libXinerama libXcursor libXdamage libXv libxkbfile alsa-lib cups ffmpeg pulseaudio libssh libXi libXtst libXrandr xmlto gstreamer1 gstreamer1-plugins
+pkg install cmake cmake-modules gccmakedep git pkgconf libX11 libXext libXinerama libXcursor libXdamage libXv libxkbfile alsa-lib cups ffmpeg pulseaudio libssh libXi libXtst libXrandr xmlto gstreamer1 gstreamer1-plugins
 ```
 ### Get FreeRDP code in you development environment
 **1.** Prepare your dev environment
