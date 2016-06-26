@@ -5,8 +5,9 @@ Debian 7 Wheezy (current Raspbian)|[3.4.2][gtk-wheezy]|[0.5.4][ssh-wheezy]|[0.9.
 Debian 8 Jessie|[3.14.5][gtk-jessie]|[0.6.3][ssh-jessie]|[0.9.9][vnc-jessie]
 Debian Sid|[3.18.8][gtk-sid]|[0.6.3][ssh-sid]|[0.9.9][vnc-sid]
 CentOS 7/RHEL 7|3.8|0.6.4|0.9.9
-Fedora 20|[3.10.9][gtk-fedora]|[0.6.4][ssh-fedora]|[0.9.9][vnc-fedora]
-Fedora 21|[3.14.8][gtk-fedora]|[0.6.4][ssh-fedora]|[0.9.10][vnc-fedora]
+Fedora 22|[3.16][gtk-fedora]|[0.7.3][ssh-fedora]|[0.9.10][vnc-fedora]
+Fedora 23|[3.18][gtk-fedora]|[0.7.3][ssh-fedora]|[0.9.10][vnc-fedora]
+Fedora 24|[3.20][gtk-fedora]|[0.7.3][ssh-fedora]|[0.9.10][vnc-fedora]
 Ubuntu 10.04 LTS (Lucid Lynx)|-|[0.4.2][ssh-lucid]|[0.9.7][vnc-lucid]
 Ubuntu 12.04 LTS (Precise Pangolin)|[3.4.2][gtk-precise]|[0.5.2][ssh-precise]|[0.9.8.2][vnc-precise]
 Ubuntu 14.04 LTS (Trusty Tahr)|[3.10.8][gtk-trusty]|[0.6.1][ssh-trusty]|[0.9.9][vnc-trusty]
