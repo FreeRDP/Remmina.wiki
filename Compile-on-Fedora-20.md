@@ -32,7 +32,7 @@ and then install packages for remmina
 sudo yum install gtk3-devel libgcrypt-devel libssh-devel libxkbfile-devel openjpeg2-devel \
  gnutls-devel libgnome-keyring-devel avahi-ui-devel avahi-ui-gtk3 \
  libvncserver-devel vte3-devel libappindicator-devel libappindicator-gtk3 libappindicator-gtk3-devel \
- telepathy-glib-devel libSM-devel
+ telepathy-glib-devel libSM-devel webkitgtk4-devel
 ```
 **2.** Remove freerdp-x11 package and all packages containing the string remmina in the package name.
 
