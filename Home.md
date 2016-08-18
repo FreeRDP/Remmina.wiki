@@ -33,16 +33,17 @@ equo- i net-misc/remmina
  ```
 
 ### Gentoo 
-to build and install 
+#to build and install 
 ```emerge -av net-misc/remmina ```
-build a binary and install  
+
+#To build a binary and install  
 ```
 emerge -avb net-misc/remmina
 ```
 ```
 emerge -avk remmina-???.tar.bz 
 ```
-(version???) on other machines as a binary if you have many Gentoo machines...  
+#(version???) on other machines as a binary if you have many Gentoo machines...  
 
 ### Arch Linux based
 
