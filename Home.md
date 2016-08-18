@@ -27,16 +27,16 @@ By default the RDP, SSH and SFTP plugins are installed. You can view a list of a
 # dnf upgrade --refresh 'remmina*' 'freerdp*'
 ```
 ### Sabayon (Gentoo Binary based based) 
-*Install : 
+* Install : 
 ```
 equo- i net-misc/remmina
  ```
 
 ### Gentoo 
-*to build and install 
+* To build and install 
 ```emerge -av net-misc/remmina ```
 
-*To build a binary and install  
+* To build a binary and install   
 ```
 emerge -avb net-misc/remmina
 ```
@@ -46,7 +46,7 @@ emerge -avk remmina*.tar.bz
 emerge -avk =net-misc/remmina-#??Version number  
 # if you have a Bin-host/Binary package server defined on your lan
 ```
-*(version???) on other machines as a binary if you have many Gentoo machines... directly from file else bin host
+* (version???) on other machines as a binary if you have many Gentoo machines... directly from file else bin host
 
 ### Arch Linux based
 
