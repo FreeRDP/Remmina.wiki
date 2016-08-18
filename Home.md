@@ -41,9 +41,12 @@ equo- i net-misc/remmina
 emerge -avb net-misc/remmina
 ```
 ```
-emerge -avk remmina-???.tar.bz 
+emerge -avk remmina*.tar.bz  
+# From cp /usr/portage/packages/net-misc remmina* > /mnt/some-usb-stick to multiple boxes
+emerge -avk =net-misc/remmina-#??Version number  
+# if you have a Bin-host/Binary package server defined on your lan
 ```
-*(version???) on other machines as a binary if you have many Gentoo machines...  
+*(version???) on other machines as a binary if you have many Gentoo machines... directly from file else bin host
 
 ### Arch Linux based
 
