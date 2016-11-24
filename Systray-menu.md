@@ -33,6 +33,19 @@ Currently Remmina detects Gnome Shell and, if detected, no Systray Menu will be 
 ### KDE
 In KDE [KStatusNotifierItem](http://api.kde.org/frameworks-api/frameworks5-apidocs/knotifications/html/classKStatusNotifierItem.html)
 
+### Plasma 5
+
+In Plasma 5 they have removed completely the support of the xembed protocol, but you can run XEmbed SNI Proxy and work around it.
+
+The goal of this project is to make xembed system trays available in Plasma:
+
+https://github.com/KDE/plasma-workspace/tree/master/xembed-sni-proxy [-]
+
+Just run 
+```sh
+xembedsniproxy
+```
+
 ### XFCE
 In XFCE ???
 
