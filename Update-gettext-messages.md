@@ -22,10 +22,10 @@ done
 rm *.po~ 
 rm messages.pot 
 
-`
+```
 
 To test remmina in another language you can start it from the command line this way:
 
 ```bash
 LANGUAGE=ru remmina
-```
+``` 
