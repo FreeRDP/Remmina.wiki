@@ -3,6 +3,36 @@ Welcome to the Remmina wiki!
 ## FOR END USERS ##
 Usually remmina is included in your linux distribution or in an external repository. Do not ask for distribution packages or precompiled binaries here. This is a development site.
 
+### For users with a distro that supports [Snap packages](https://snapcraft.io/), including Ubuntu and debian ###
+
+Ensure you've `snapd` instealled in your system. Then in Ubuntu you can install the last release from the Software center, looking for `remmina`, otherwise you can install it from terminal with:
+
+```sh
+sudo snap install remmina
+```
+
+If you want to install latest git revision of remmina, you can use it from the `edge` channel:
+
+```sh
+sudo snap install remmina  --edge
+```
+
+Or update the current installed version with the selected channel:
+
+```sh
+sudo snap refresh remmina --channel=edge # use --channel=stable otherwise
+```
+
+To enable some advanced features such as `mount-control` (to manage mount positions), `avahi-observer` (to automatically look for local servers to connect to), `cups-control` (to manage printing) you should run something like:
+
+```sh
+sudo snap connect remmina:avahi-observe :avahi-observe # servers discovery
+sudo snap connect remmina:cups-control :cups-control # printing
+sudo snap connect remmina:mount-observe :mount-observe # mount management
+```
+
+Snap packages will be updated automatically and will include both latest `FreeRDP` git and latest `libssh 0.7` release (for better security).
+
 ### For Ubuntu users we have an official PPA with Remmina 1.2 ###
 https://launchpad.net/~remmina-ppa-team/+archive/ubuntu/remmina-next
 
