@@ -5,7 +5,7 @@ Usually remmina is included in your linux distribution or in an external reposit
 
 ### For users with a distro that supports [Snap packages](https://snapcraft.io/), including Ubuntu and debian ###
 
-Ensure you've `snapd` instealled in your system. Then in Ubuntu you can install the last release from the Software center, looking for `remmina`, otherwise you can install it from terminal with:
+Ensure you've `snapd` installed in your system. Then in Ubuntu you can install the last release from the Software center, looking for `remmina`, otherwise you can install it from terminal with:
 
 ```sh
 sudo snap install remmina
