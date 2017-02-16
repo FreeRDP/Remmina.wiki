@@ -56,7 +56,7 @@ By default the RDP, SSH and SFTP plugins are installed. You can view a list of a
 # dnf copr enable hubbitus/remmina-next
 # dnf upgrade --refresh 'remmina*' 'freerdp*'
 ```
-### Sabayon (Gentoo Binary based based) 
+### Sabayon (Gentoo Binary based) 
 * Install : 
 ```
 equo- i net-misc/remmina
