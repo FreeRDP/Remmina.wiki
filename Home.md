@@ -3,7 +3,28 @@ Welcome to the Remmina wiki!
 ## FOR END USERS ##
 Usually remmina is included in your linux distribution or in an external repository. Do not ask for distribution packages or precompiled binaries here. This is a development site.
 
+
+
+### For Ubuntu users we have an official PPA with Remmina 1.2 ###
+https://launchpad.net/~remmina-ppa-team/+archive/ubuntu/remmina-next
+
+To install it, just copy and paste the following three lines on a terminal window
+```
+sudo apt-add-repository ppa:remmina-ppa-team/remmina-next
+sudo apt-get update
+sudo apt-get install remmina remmina-plugin-rdp libfreerdp-plugins-standard
+```
+Don't forget to exit/kill al your running instances of remmina. The best way to do it is to **reboot** your PC. Or, if you cannot reboot, kill all running remmina with
+```
+sudo killall remmina
+```
+By default the RDP, SSH and SFTP plugins are installed. You can view a list of available plugins with `apt-cache search remmina-plugin`
+
+The remmina-next PPA can be used for Raspberry Pi 2 and 3, provided that you are running one of the supported *ubuntu derivatives on your Raspberry Pi.
+
 ### For users with a distro that supports [Snap packages](https://snapcraft.io/), including Ubuntu and debian ###
+
+_We are still working to deliver a stable Snap package, if you encounter any issues, try first an other mean of installation and only after report the problem through https://github.com/FreeRDP/Remmina/issues_
 
 Ensure you've `snapd` installed in your system. Then in Ubuntu you can install the last release from the Software center, looking for `remmina`, otherwise you can install it from terminal with:
 
@@ -32,23 +53,6 @@ sudo snap connect remmina:mount-observe :mount-observe # mount management
 ```
 
 Snap packages will be updated automatically and will include both latest `FreeRDP` git and latest `libssh 0.7` release (for better security).
-
-### For Ubuntu users we have an official PPA with Remmina 1.2 ###
-https://launchpad.net/~remmina-ppa-team/+archive/ubuntu/remmina-next
-
-To install it, just copy and paste the following three lines on a terminal window
-```
-sudo apt-add-repository ppa:remmina-ppa-team/remmina-next
-sudo apt-get update
-sudo apt-get install remmina remmina-plugin-rdp libfreerdp-plugins-standard
-```
-Don't forget to exit/kill al your running instances of remmina. The best way to do it is to **reboot** your PC. Or, if you cannot reboot, kill all running remmina with
-```
-sudo killall remmina
-```
-By default the RDP, SSH and SFTP plugins are installed. You can view a list of available plugins with `apt-cache search remmina-plugin`
-
-The remmina-next PPA can be used for Raspberry Pi 2 and 3, provided that you are running one of the supported *ubuntu derivatives on your Raspberry Pi.
 
 ### Fedora
 
