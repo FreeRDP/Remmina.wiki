@@ -24,7 +24,8 @@ The remmina-next PPA can be used for Raspberry Pi 2 and 3, provided that you are
 
 ### For users with a distro that supports [Snap packages](https://snapcraft.io/), including Ubuntu and debian ###
 
-_We are still working to deliver a stable Snap package, if you encounter any issues, try first an other mean of installation and only after report the problem through https://github.com/FreeRDP/Remmina/issues_
+_We are still working to deliver a stable Snap package, if you encounter any issues, try first an other mean of installation and only after report the problem through https://github.com/FreeRDP/Remmina/issues.
+Snap currently lacks some functionalities, like [gnome keyring/kwallet access](https://bugs.launchpad.net/snapd/+bug/1653769), which will prevent Remmina to save passwords._
 
 Ensure you've `snapd` installed in your system. Then in Ubuntu you can install the last release from the Software center, looking for `remmina`, otherwise you can install it from terminal with:
 
