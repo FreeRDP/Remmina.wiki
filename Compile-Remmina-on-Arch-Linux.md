@@ -8,19 +8,20 @@ You will also find the uninstall instructions at the bottom of this page.
 
 **ChangeLog**
 - Initial write: Jul 16 2015
+- Added support for libappindicators, fixed freerdp lib dir: Jun 10 2017
 
 
 You must be **root** to follow this guide.
 
-**1.** Update your system and install all packages required to build freerdp and remmina:
+**1.** Update your system
 ```
 pacman -Syu
 ```
 and reboot if needed.
 
-Install packages needed for compilation:
+Install packages needed to compile FreeRDP and Remmina:
 ```
-pacman -S base-devel git libssh libvncserver gnome-keyring libgnome-keyring libpulse vte3 cmake
+pacman -S base-devel git libssh libvncserver gnome-keyring libgnome-keyring libpulse vte3 cmake libappindicator-gtk3
 ```
 **2.** Remove installed versions of remmina and freerdp
 
@@ -49,9 +50,9 @@ Please note that the above line will make FreeRDP install in /opt/remmina_devel/
 ```
 make && make install
 ```
-**7.** Make your system dynamic loader aware of the new libraries you installed. For Ubuntu x64:
+**7.** Make your system dynamic loader aware of the new libraries you installed. For Arch x64:
 ```
-echo /opt/remmina_devel/freerdp/lib | sudo tee /etc/ld.so.conf.d/freerdp_devel.conf > /dev/null
+echo /opt/remmina_devel/freerdp/lib64 | sudo tee /etc/ld.so.conf.d/freerdp_devel.conf > /dev/null
 sudo ldconfig
 ```
 Please note: on arch 64 bit systems, the above lib directory could be different (`/opt/remmina_devel/freerdp/lib64`)
