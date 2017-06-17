@@ -1,6 +1,6 @@
-# Quick and dirty guide for compiling remmina on Fedora 20
+# Quick and dirty guide for compiling remmina on Fedora 20 - 26
 
-These are the instructions for people who want to test the latest version of Remmina on Fedora 20
+These are the instructions for people who want to test the latest version of Remmina on Fedora 20 - 26
 
 You will obtain Remmina and FreeRDP compiled under the /opt/remmina_devel/ subdir, so they will not mess up your system too much. This is ideal for testing remmina.
 
@@ -11,16 +11,18 @@ You will also find the uninstall instructions at the bottom of this page.
 - Updated: Aug 30 2014 (compile with libappindicator)
 - Updated: Sep 2 2014 (notes for Gnome Shell Users)
 - Update: Oct 3 2014 (change from branch "gtk3" to "next")
-- Update Oct 15 2014: addedd -DWITH_CUPS=on -DWITH_WAYLAND=off to freerdp parameters
+- Update Oct 15 2014: added -DWITH_CUPS=on -DWITH_WAYLAND=off to freerdp parameters
+- Update June 17th 2017: added rpmfusion prereq for modern Fedora's ( tested on 26b1 )
 
-*UNTESTED*: use at your own risk
+*use at your own risk*
 
 **1.** Update your system and install all packages required to build freerdp and remmina:
 ```
 sudo yum -y update
 ```
-and reboot if needed. Then install packages for freerdp
+and reboot if needed. Then install packages for freerdp, rpmfusion free is needed for ffmpeg-devel
 ```
+sudo dnf install https://download1.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm
 sudo yum install gcc gcc-c++ cmake openssl-devel libX11-devel libXext-devel \
   libXinerama-devel libXcursor-devel \
   libXdamage-devel libXv-devel libxkbfile-devel alsa-lib-devel cups-devel ffmpeg-devel glib2-devel \
