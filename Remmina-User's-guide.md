@@ -28,7 +28,7 @@ Use this if you don't need or want to save your connection.
 Only RDP, SSH, VNC and NX are supported in the quick connect.
 ![Remmina Quick connect using RDP](http://www.remmina.org/images/Remmina_quick_rdp.png)
 1. Choose the protocol
-2. Insert the sarver name
+2. Insert the server name
 3. Click on connect
 ### Create a new Profile
 1. Click on the "New Profile" icon
