@@ -19,8 +19,9 @@ sudo apt-get update
 ```
 4. Install remmina packages
 ```
-sudo apt-get install remmina remmina-plugin-rdp remmina-plugin-gnome libfreerdp-plugins-standard
+sudo apt-get install remmina \
+   remmina-plugin-rdp remmina-plugin-gnome \
+   libfreerdp-plugins-standard
 ```
 Happy testing :)
-
 
