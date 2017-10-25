@@ -1,7 +1,7 @@
 # Testing under Ubuntu with the remmina-next-daily PPA
 
-Remmina users using Ubuntu and derivatives are warmly invited to use our **remmina-next** PPA, as explained on our [Remmina Wiki Homepage](https://github.com/FreeRDP/Remmina/wiki).
-The **remmina-next** PPA is updated with every release we make on github, therefore it can be considered **stable**.
+Remmina users using Ubuntu and derivatives are warmly invited to use our **remmina-next** PPA, as explained in our [Remmina Wiki Homepage](https://github.com/FreeRDP/Remmina/wiki).
+The **remmina-next** PPA is updated every official [release](https://github.com/FreeRDP/Remmina/releases), therefore it can be considered **stable**.
 
 We also provide an **unstable** PPA, called **remmina-next-daily**. remmina-next-daily is updated daily and contains our latest patches we push on the _next_ github branch.
 
@@ -23,5 +23,6 @@ sudo apt-get install remmina \
    remmina-plugin-rdp remmina-plugin-gnome \
    libfreerdp-plugins-standard
 ```
+
 Happy testing :)
 
