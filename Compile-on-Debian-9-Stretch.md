@@ -1,5 +1,7 @@
 # Quick and dirty guide for compiling remmina on Debian 9
 
+****NOTE: THIS IS NO LONGER REQUIRED, [REMMINA IS NOW AVAILABLE FROM DEBIAN BACKPORTS](https://www.remmina.org/wp/debian-the-boys-are-backport-in-town).****
+
 These are instructions for people or software developers who want to contribute to the latest version of Remmina on Debian 9 Stretch.
 
 By following these instructions, you will get Remmina and FreeRDP compiled under the /opt/remmina_devel/ subdir, so they will not mess up your system too much. This is ideal for testing remmina.
