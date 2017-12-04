@@ -1,9 +1,7 @@
 Welcome to the Remmina wiki!
 
 ## FOR END USERS ##
-Usually remmina is included in your linux distribution or in an external repository. Do not ask for distribution packages or precompiled binaries here. This is a development site.
-
-
+Usually Remmina is included in your GNU/Linux distribution or in an external repository. Do not ask for distribution packages or precompiled binaries here. This is a development site.
 
 ### For Ubuntu users we have an official PPA with Remmina 1.2 ###
 https://launchpad.net/~remmina-ppa-team/+archive/ubuntu/remmina-next
@@ -21,6 +19,20 @@ sudo killall remmina
 By default the RDP, SSH and SFTP plugins are installed. You can view a list of available plugins with `apt-cache search remmina-plugin`
 
 The remmina-next PPA can be used for Raspberry Pi 2 and 3, provided that you are running one of the supported *ubuntu derivatives on your Raspberry Pi.
+
+### For Debian 9 (Stretch) users, Remmina is available from the Backports repository ###
+
+Remmina is not available on the default Debian repositories.
+
+The [Debian Backports](https://backports.debian.org/Instructions/) repository must be enabled to install it, see [this blog post](https://www.remmina.org/wp/debian-the-boys-are-backport-in-town/) for more information.
+
+To install Remmina from Debian Backports, just copy and paste the following lines on a terminal window:
+
+```
+echo 'http://ftp.debian.org/debian stretch-backports main' | sudo tee --append /etc/apt/sources.list.d/stretch-backports.list >> null
+apt update
+apt install -t stretch-backports remmina remmina-plugin-rdp remmina-plugin-gnome libfreerdp-plugins-standard
+```
 
 ### For users with a distro that supports [Snap packages](https://snapcraft.io/), including Ubuntu and debian ###
 
