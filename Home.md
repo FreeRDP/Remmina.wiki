@@ -34,7 +34,7 @@ apt update
 apt install -t stretch-backports remmina remmina-plugin-rdp remmina-plugin-gnome libfreerdp-plugins-standard
 ```
 
-### For users with a distro that supports [Snap packages](https://snapcraft.io/), including Ubuntu and debian ###
+### For users with a distro that supports [Snap packages](https://snapcraft.io/), including Ubuntu ###
 
 _We are still working to deliver a stable Snap package, if you encounter any issues, try first an other mean of installation and only after report the problem through https://github.com/FreeRDP/Remmina/issues.
 Snap currently lacks some functionalities, like [gnome keyring/kwallet access](https://bugs.launchpad.net/snapd/+bug/1653769), which will prevent Remmina to save passwords._
@@ -128,7 +128,6 @@ Here, on github, we have three official branches:
 
 * How to compile "next" branch on [Ubuntu 14.04](Compile-on-Ubuntu-14.04) and [Ubuntu 16.04](Compile-on-Ubuntu-16.04).
 * How to compile "next" branch on [Fedora 20](Compile-on-Fedora-20).
-* For Debian 7.6 you can use the Ubuntu guide, but you must disable SSH with -DWITH_LIBSSH=OFF when executing cmake. libssh provided with debian 7 (v 5.4) is older than the needed version 6.x.
 
 ### Links ###
 We also have a website: http://www.remmina.org
