@@ -29,7 +29,7 @@ The [Debian Backports](https://backports.debian.org/Instructions/) repository mu
 To install Remmina from Debian Backports, just copy and paste the following lines on a terminal window:
 
 ```
-echo 'http://ftp.debian.org/debian stretch-backports main' | sudo tee --append /etc/apt/sources.list.d/stretch-backports.list >> null
+echo 'deb http://ftp.debian.org/debian stretch-backports main' | sudo tee --append /etc/apt/sources.list.d/stretch-backports.list >> /dev/null
 sudo apt update
 sudo apt install -t stretch-backports remmina remmina-plugin-rdp remmina-plugin-gnome libfreerdp-plugins-standard
 ```
