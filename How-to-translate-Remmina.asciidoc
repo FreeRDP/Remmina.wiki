@@ -1,0 +1,6 @@
+Here we can write instructions for translators on how to translate Remmina.
+
+How to find existing translation
+How to add new translation
+How to update existing translation
+How to submit translation
