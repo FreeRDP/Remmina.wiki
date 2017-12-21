@@ -8,7 +8,7 @@ cd $REMMINATOP
 find . -name "*.c" | sed 's/^.\///' >| remmina/po/POTFILES.in 
 find . -name "*.glade" | sed 's/^.\///' >> remmina/po/POTFILES.in 
 vi remmina/po/POTFILES.in #Remove unneded files, i.e. build files 
-xgettext --files-from=remmina/po/POTFILES.in -k_ -kN_ -ktranslatable --output=remmina/po/messages.pot 
+xgettext --files-from=remmina/po/POTFILES.in -k_ -kN_ -ktranslatable --output=remmina/po/messages.pot --copyright-holder="2014-2017 Antenore Gatta, Giovanni Panozzo" --package-name="Remmina" --package-version="1.2.0-rcgit-24" --msgid-bugs-address="admin@remmina.org"
 cd $REMMINATOP/remmina/po 
 for i in *.po; do  
 msgmerge -N --backup=off --update $i messages.pot 
