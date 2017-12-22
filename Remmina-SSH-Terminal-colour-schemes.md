@@ -4,7 +4,7 @@
 
 You can chose a colour scheme directly in the advanced TAB of your SSH connection profile
 
-![Chossing a colour scheme in the Remmina SSH profile](https://imgur.com/PeJRFQv)
+![Chossing a colour scheme in the Remmina SSH profile](https://i.imgur.com/PeJRFQv.png)
 
 There are 6 predefined colour schemes
 
@@ -12,12 +12,12 @@ There are 6 predefined colour schemes
 
 You can import a colour scheme from the general preferences
 
-![Importing a color scheme - screenshot](https://imgur.com/tb8FBP4)
+![Importing a color scheme - screenshot](https://i.imgur.com/tb8FBP4.png)
 
 Several colour schemes are available to download on the [iTerm2-Color-Schemes repository on GitHub](https://github.com/mbadolato/iTerm2-Color-Schemes/tree/master/remmina). 
 
 As soon as you have found one you like, you must set "Custom colour scheme" in the SSH profile advanced TAB.
 
-![Custom Colour Scheme](https://imgur.com/gQavQZH) 
+![Custom Colour Scheme](https://i.imgur.com/gQavQZH.png) 
 
 
