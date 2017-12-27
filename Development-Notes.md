@@ -1,5 +1,9 @@
 Use this page to add useful links and notes to help out with the development
 
+# Remmina generated documentation
+
+https://daguniverse.github.io/RemminaDoc/index.html
+
 # GTK3
 
 ## GTK3 Deprecation mini guide
