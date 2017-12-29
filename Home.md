@@ -125,10 +125,14 @@ Here, on github, we have three official branches:
 
 "gtk2" branch: a special remmina 1.1.1 version compatible with GTK2, compiles with freerdp 1.1 stable
 
-### REMMINA COMPILATION GUIDES ###
+### REMMINA BUILDUING GUIDES ###
 
 * How to compile "next" branch on [Ubuntu 14.04](Compile-on-Ubuntu-14.04) and [Ubuntu 16.04](Compile-on-Ubuntu-16.04).
 * How to compile "next" branch on [Fedora 20](Compile-on-Fedora-20).
 
-### Links ###
+### REMMINA GENERATED DOCUMENTATION
+
+[Remmina Development Doc](https://daguniverse.github.io/RemminaDoc/)
+
+## Links ##
 We also have a website: http://www.remmina.org
