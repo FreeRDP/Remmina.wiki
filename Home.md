@@ -36,14 +36,25 @@ sudo apt install -t stretch-backports remmina remmina-plugin-rdp remmina-plugin-
 
 ### For users with a distro that supports [Snap packages](https://snapcraft.io/), including Ubuntu ###
 
-_We are still working to deliver a stable Snap package, if you encounter any issues, try first an other mean of installation and only after report the problem through https://github.com/FreeRDP/Remmina/issues.
-Snap currently lacks some functionalities, like [gnome keyring/kwallet access](https://bugs.launchpad.net/snapd/+bug/1653769), which will prevent Remmina to save passwords._
+_We are still working to deliver a stable Snap package, but we still have many issues with SNAP packaging. If you encounter any issues, try first an other mean of installation and only after report the problem through https://github.com/FreeRDP/Remmina/issues.
+Snap currently lacks some functionalities, read this chapter to find more informations.
+Please also note note that currently the SNAP package does not work under Ubuntu 17.10 + Wayland, see [issue #1414](https://github.com/FreeRDP/Remmina/issues/1414)._
 
 Ensure you've `snapd` installed in your system. Then in Ubuntu you can install the last release from the Software center, looking for `remmina`, otherwise you can install it from terminal with:
 
 ```sh
 sudo snap install remmina
 ```
+Please note that this is not enough to make remmina fully functional, due to some limitations of the snap subsystem.
+
+Some features, for example password saving via a keyring, are disabled and *must* be manually enabled:
+```sh
+sudo snap connect remmina:avahi-observe :avahi-observe # servers discovery
+sudo snap connect remmina:cups-control :cups-control # printing
+sudo snap connect remmina:mount-observe :mount-observe # mount management
+sudo snap connect remmina:password-manager-service :password-manager-service # password manager
+```
+Some features just don't work, for example accessing your personal ~/.ssh directory is not possible for a snap. You have to manually copy your ~/.ssh/* files under ~/snap/remmina/common/.ssh/
 
 If you want to install latest git revision of remmina, you can use it from the `edge` channel:
 
@@ -55,15 +66,6 @@ Or update the current installed version with the selected channel:
 
 ```sh
 sudo snap refresh remmina --channel=edge # use --channel=stable otherwise
-```
-
-To enable some advanced features such as `mount-control` (to manage mount positions), `avahi-observer` (to automatically look for local servers to connect to), `cups-control` (to manage printing) you should run something like:
-
-```sh
-sudo snap connect remmina:avahi-observe :avahi-observe # servers discovery
-sudo snap connect remmina:cups-control :cups-control # printing
-sudo snap connect remmina:mount-observe :mount-observe # mount management
-sudo snap connect remmina:password-manager-service :password-manager-service # password manager
 ```
 
 Snap packages will be updated automatically and will include both latest `FreeRDP` git and latest `libssh 0.7` release (for better security).
