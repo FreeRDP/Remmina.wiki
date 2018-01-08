@@ -11,6 +11,7 @@ You will also find the uninstall instructions at the bottom of this page.
 **Changelog**
 * Initial write: Mar 30 2016.
 * Apr 19 2016: added apt-get remove for libwinpr and other packages
+* Jan 08 2016: added libsoup2.4-dev libjson-glib-dev to dependencies
 
 **1.** Install all packages required to build freerdp and remmina:
 ```
@@ -21,7 +22,8 @@ sudo apt-get install build-essential git-core cmake libssl-dev libx11-dev libxex
   libavcodec-dev libxtst-dev libgtk-3-dev libgcrypt11-dev libssh-dev libpulse-dev \
   libvte-2.91-dev libxkbfile-dev libtelepathy-glib-dev libjpeg-dev \
   libgnutls-dev libgnome-keyring-dev libavahi-ui-gtk3-dev libvncserver-dev \
-  libappindicator3-dev intltool libsecret-1-dev libwebkit2gtk-4.0-dev libsystemd-dev
+  libappindicator3-dev intltool libsecret-1-dev libwebkit2gtk-4.0-dev libsystemd-dev \
+  libsoup2.4-dev libjson-glib-dev
 ```
 **2.** Remove freerdp-x11 package and all packages containing the string remmina in the package name.
 ```
