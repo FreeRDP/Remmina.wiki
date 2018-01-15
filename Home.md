@@ -34,6 +34,25 @@ sudo apt update
 sudo apt install -t stretch-backports remmina remmina-plugin-rdp remmina-plugin-gnome libfreerdp-plugins-standard
 ```
 
+### Raspberry PI with Raspbian Pixel 9.X
+
+On the Raspberry Pi we strongly advise you to use an ubuntu derivative, for example xubuntu, and install remmina using our ubuntu's PPA remmina-next as explained in this page.
+
+But you can also install remmina on Raspbian Pixel 9.X (stretch) using the officials Debian stretch backports by following the following instructions:
+* Install dirmngr: `sudo apt install dirmngr`
+* Add the following line at the end of /etc/apt/sources.list ```deb http://ftp.debian.org/debian stretch-backports main```
+* Import the appropriate keys for the backports
+```
+sudo gpg --keyserver pgpkeys.mit.edu --recv-key 7638D0442B90D010
+sudo gpg -a --export 7638D0442B90D010 | sudo apt-key add -
+```
+* Install remmina
+```
+sudo apt update
+sudo apt install gnome-keyring
+sudo apt install -t stretch-backports remmina remmina-plugin-rdp
+```
+
 ### For users with a distro that supports [Snap packages](https://snapcraft.io/), including Ubuntu ###
 
 _We are still working to deliver a stable Snap package, but we still have many issues with SNAP packaging. If you encounter any issues, try first an other mean of installation and only after report the problem through https://github.com/FreeRDP/Remmina/issues.
