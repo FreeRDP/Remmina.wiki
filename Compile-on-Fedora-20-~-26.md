@@ -27,14 +27,14 @@ sudo yum install gcc gcc-c++ cmake openssl-devel libX11-devel libXext-devel \
   libXinerama-devel libXcursor-devel \
   libXdamage-devel libXv-devel libxkbfile-devel alsa-lib-devel cups-devel ffmpeg-devel glib2-devel \
   pulseaudio-libs-devel git libssh-devel libXi-devel libXtst-devel xmlto gstreamer1-devel \
-  libXrandr-devel gstreamer1-plugins-base-devel 
+  libXrandr-devel gstreamer1-plugins-base-devel
 ```
 and then install packages for remmina
 ```
 sudo yum install gtk3-devel libgcrypt-devel libssh-devel libxkbfile-devel openjpeg2-devel \
  gnutls-devel libgnome-keyring-devel avahi-ui-devel avahi-ui-gtk3 \
  libvncserver-devel vte3-devel libappindicator-devel libappindicator-gtk3 libappindicator-gtk3-devel \
- telepathy-glib-devel libSM-devel webkitgtk4-devel
+ telepathy-glib-devel libSM-devel webkitgtk4-devel json-glib-devel libsoup-devel
 ```
 **2.** Remove freerdp-x11 package and all packages containing the string remmina in the package name.
 
