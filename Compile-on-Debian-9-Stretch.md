@@ -21,7 +21,7 @@ sudo apt purge libssl-dev
 sudo apt install build-essential git-core libssh-dev cmake libx11-dev libxext-dev libxinerama-dev \
   libxcursor-dev libxdamage-dev libxv-dev libxkbfile-dev libasound2-dev libcups2-dev libxml2 libxml2-dev \
   libxrandr-dev libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev \
-  libxi-dev libavutil-dev \
+  libxi-dev libavutil-dev libjson-glib-dev\
   libavcodec-dev libxtst-dev libgtk-3-dev libgcrypt11-dev  libpulse-dev \
   libvte-2.91-dev libxkbfile-dev libtelepathy-glib-dev libjpeg-dev \
   libgnutls28-dev libgnome-keyring-dev libavahi-ui-gtk3-dev libvncserver-dev \
