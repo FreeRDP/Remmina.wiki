@@ -134,6 +134,14 @@ There are also some external, not supported plugins provided by [Muflone](https:
 * [remmina-plugin-url](https://aur.archlinux.org/packages/remmina-plugin-url/) A protocol plugin for Remmina to open an URL in an external browser.
 * [remmina-plugin-webkit](https://aur.archlinux.org/packages/remmina-plugin-webkit/) A protocol plugin for Remmina to launch a GTK+ Webkit browser.
 
+### Solus
+
+Simply install the newest version of Remmina from the repository with the following command:
+```
+sudo eopkg update-repo
+sudo eopkg install remmina
+```
+
 
 ## FOR DEVELOPERS, PACKAGERS AND TESTERS ##
 ### CURRENT STATUS ###
