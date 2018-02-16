@@ -19,6 +19,7 @@ Ubuntu 15.04 (Vivid Vervet)|[3.14.7][gtk-vivid]|[0.6.3][ssh-vivid]|[0.9.9][vnc-v
 Ubuntu 16.04 (Xenial Xerus)|[3.18.9][gtk-xenial]|[0.6.3][ssh-xenial]|[0.9.10][vnc-xenial]
 Ubuntu 17.04 (Zesty Zapus)|[3.22.11][gtk-zesty]|[0.7.3][ssh-zesty]|[0.9.11][vnc-zesty]
 Arch Linux|[3.22.12][gtk-arch]|[0.7.5][ssh-arch]|[0.9.11][vnc-arch]
+Solus|[3.22.26][gtk-solus]|[0.7.5][ssh-solus]|[0.9.11][vnc-solus]
 
 [gtk-wheezy]: https://packages.debian.org/wheezy/libgtk-3-0
 [gtk-jessie]: https://packages.debian.org/jessie/libgtk-3-0
@@ -32,6 +33,7 @@ Arch Linux|[3.22.12][gtk-arch]|[0.7.5][ssh-arch]|[0.9.11][vnc-arch]
 [gtk-zesty]: http://packages.ubuntu.com/zesty/libgtk-3-0
 [gtk-arch]: https://www.archlinux.org/packages/extra/i686/gtk3/
 [gtk-fedora]: https://apps.fedoraproject.org/packages/gtk3
+[gtk-solus]: https://dev.solus-project.com/source/libgtk-3/
 
 [ssh-wheezy]: https://packages.debian.org/wheezy/libssh-4
 [ssh-jessie]: https://packages.debian.org/jessie/libssh-4
@@ -46,6 +48,7 @@ Arch Linux|[3.22.12][gtk-arch]|[0.7.5][ssh-arch]|[0.9.11][vnc-arch]
 [ssh-zesty]: http://packages.ubuntu.com/zesty/libssh-4
 [ssh-arch]: https://www.archlinux.org/packages/extra/i686/libssh/
 [ssh-fedora]: https://apps.fedoraproject.org/packages/libssh
+[ssh-solus]: https://dev.solus-project.com/source/libssh/
 
 [vnc-wheezy]: https://packages.debian.org/wheezy/libvncserver0
 [vnc-jessie]: https://packages.debian.org/jessie/libvncserver0
@@ -60,3 +63,4 @@ Arch Linux|[3.22.12][gtk-arch]|[0.7.5][ssh-arch]|[0.9.11][vnc-arch]
 [vnc-zesty]: http://packages.ubuntu.com/zesty/libvncserver1
 [vnc-arch]: https://www.archlinux.org/packages/extra/i686/libvncserver/
 [vnc-fedora]: https://apps.fedoraproject.org/packages/libvncserver
+[vnc-solus]: https://dev.solus-project.com/source/libssh/
