@@ -1,15 +1,15 @@
-# Remmina dependencies.
+# Compiling Remmina on FreeBSD 11
 
-In order to use Remmina, you need at least one plugin, here we explain you how to build Remmina with most plugins but mainly with FreerDP support.
+In order to use Remmina, you need at least one plugin, here we explain you how to build Remmina with most plugins but mainly with FreeRDP support.
 
 ## How to compile FreeRDP
 
-Follow the next procedure to install FreerDPP
+Follow the next procedure to compile FreerRDP
 
 ### Install FreeRDP dependencies
 
 ```sh
-pkg install cmake cmake-modules gccmakedep git pkgconf libX11 libXext libXinerama libXcursor libXdamage libXv libxkbfile alsa-lib cups ffmpeg pulseaudio libssh libXi libXtst libXrandr xmlto gstreamer1 gstreamer1-plugins
+pkg install cmake gccmakedep git pkgconf libX11 libXext libXinerama libXcursor libXdamage libXv libxkbfile alsa-lib cups ffmpeg pulseaudio libssh libXi libXtst libXrandr xmlto gstreamer1 gstreamer1-plugins ffmpeg libx264
 ```
 ### Get FreeRDP code in you development environment
 **1.** Prepare your dev environment
@@ -42,7 +42,7 @@ service ldconfig restart
 ```
 **6.** Link the xfreerdp executable
 
-If you use Gnome, you probably have FreerDP installed under /usr/local. Gnome needs vinagre that needs FreerDP, so you won't be able to remove FreeRDP, that shouldn't be an issue as we installed the git version under /opt... But keep this in mind if you'll have troubles.
+If you use Gnome, you probably have FreeRDP installed under /usr/local. Gnome needs vinagre that needs FreeRDP, so you won't be able to remove FreeRDP, that shouldn't be an issue as we installed the git version under /opt... But keep this in mind if you'll have troubles.
 If you don't have Gnome, you can link xfreerdp under /usr/local/bin
 ```
 sudo ln -s /opt/remmina_devel/freerdp/bin/xfreerdp /usr/local/bin/
@@ -54,7 +54,7 @@ xfreerdp +clipboard /sound:rate:44100,channel:2 /v:hostname /u:username
 ## How to compile Remmina
 **1.** Install Remmina dependencies.
 ```
-pkg install avahi-gtk3 gtk3 libgcrypt webkit2-gtk3 webkit-gtk3 gnutls avahi vte3-290 vte3 telepathy-glib libSM openjpeg libvncserver
+pkg install avahi-gtk3 gtk3 libgcrypt webkit2-gtk3 webkit-gtk3 gnutls avahi vte3 telepathy-glib libSM openjpeg libvncserver
 ```
 **2.** Install gnome keyring or similar password storage for your specific desktop
 ```
