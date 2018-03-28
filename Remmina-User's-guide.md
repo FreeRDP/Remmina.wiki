@@ -39,3 +39,12 @@ Only RDP, SSH, VNC and NX are supported in the quick connect.
 - You can ask Remmina to execute commands before and after the connection
 - If you use Avahi, you can search available hosts as highlighted
 - You can group different connections.
+
+# Options
+* Name: this is the name you gave to this connection, it's just for you to recognize it easily.
+* Group:
+* Protocol: here you choose the protocol type: [[RDP]], [[SFTP]], [[SSH]]
+* Pre-command: what to do before starting the connection
+* Post-command: what to do after closing the connection
+## General
+* Server: here you put the IP address of the remote machine
