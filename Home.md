@@ -36,24 +36,23 @@ sudo apt install -t stretch-backports remmina remmina-plugin-rdp remmina-plugin-
 
 ### Raspberry Pi
 
-On the Raspberry Pi we strongly advise you to use an ubuntu derivative, for example Ubuntu Mate, and install remmina using our ubuntu's PPA remmina-next as explained in this page.
-
-Installing debian stretch backports on Raspbian 9.X currently does not work, see issue [1532](https://github.com/FreeRDP/Remmina/issues/1532)
-
-~~But you can also install remmina on Raspbian Pixel 9.X (stretch) using the officials Debian stretch backports by following the following instructions:~~
-~~* Install dirmngr: `sudo apt install dirmngr`~~
-~~* Add the following line at the end of /etc/apt/sources.list ```deb http://ftp.debian.org/debian stretch-backports main```~~
-~~* Import the appropriate keys for the backports~~
-~~```~~
-~~sudo gpg --keyserver pgpkeys.mit.edu --recv-key 7638D0442B90D010
-sudo gpg -a --export 7638D0442B90D010 | sudo apt-key add -~~
-~~```~~
-~~* Install remmina~~
-~~```~~
-~~sudo apt update
+We have our Remmina package repository for Raspbian Pixel 9.X (stretch), tested on RPi 3B and 3B+, use the following commands to add our repository to your Raspbian:
+```
+sudo apt-key adv --fetch-keys http://www.remmina.org/raspbian/remmina_raspbian.asc
+sudo bash -c 'echo "deb http://www.remmina.org/raspbian/ stretch main" > /etc/apt/sources.list.d/remmina_raspbian.list'
+```
+Then you can install remmina
+```
+sudo apt update
+sudo apt install remmina
+```
+It's also strongly advised to install gnome-keyring to make Remmina save encrypted passwords in a safer place than .remmina text files.
+```
 sudo apt install gnome-keyring
-sudo apt install -t stretch-backports remmina remmina-plugin-rdp~~
-~~```~~
+```
+
+On the Raspberry Pi you can also use an Ubuntu derivative, for example Ubuntu Mate, and install Remmina using our ubuntu's PPA remmina-next as explained in this page.
+
 
 ### For users with a distro that supports [Flatpak](https://flathub.org/), including Ubuntu ###
 
