@@ -38,6 +38,7 @@ sudo apt install -t stretch-backports remmina remmina-plugin-rdp remmina-plugin-
 
 We have our Remmina package repository for Raspbian Pixel 9.X (stretch), tested on RPi 3B and 3B+, use the following commands to add our repository to your Raspbian:
 ```
+sudo apt-get install dirmngr
 sudo apt-key adv --fetch-keys http://www.remmina.org/raspbian/remmina_raspbian.asc
 sudo bash -c 'echo "deb http://www.remmina.org/raspbian/ stretch main" > /etc/apt/sources.list.d/remmina_raspbian.list'
 ```
