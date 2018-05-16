@@ -63,7 +63,7 @@ pkg install gnome-keyring
 **3.** Clone Remmina
 ```
 cd ~/remmina_devel
-git clone https://github.com/FreeRDP/Remmina.git -b next
+git clone https://github.com/FreeRDP/Remmina.git
 ```
 **4.** Configure compile settings
 ```
