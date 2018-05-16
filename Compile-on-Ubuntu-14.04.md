@@ -81,10 +81,10 @@ sudo ln -s /opt/remmina_devel/freerdp/bin/xfreerdp /usr/local/bin/
 xfreerdp +clipboard /sound:rate:44100,channel:2 /v:hostname /u:username
 ```
 
-**10.** Now clone remmina repository, "next" branch, to your devel dir:
+**10.** Now clone remmina repository to your devel dir:
 ```
 cd ~/remmina_devel
-git clone https://github.com/FreeRDP/Remmina.git -b next
+git clone https://github.com/FreeRDP/Remmina.git
 ```
 
 **11.** Configure Remmina for compilation
