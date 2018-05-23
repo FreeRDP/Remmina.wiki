@@ -23,7 +23,7 @@ sudo apt-get install build-essential git-core cmake libssl-dev libx11-dev libxex
   libvte-2.91-dev libxkbfile-dev libtelepathy-glib-dev libjpeg-dev \
   libgnutls-dev libgnome-keyring-dev libavahi-ui-gtk3-dev libvncserver-dev \
   libappindicator3-dev intltool libsecret-1-dev libwebkit2gtk-4.0-dev libsystemd-dev \
-  libsoup2.4-dev libjson-glib-dev
+  libsoup2.4-dev libjson-glib-dev libavresample-dev
 ```
 **2.** Remove freerdp-x11 package and all packages containing the string remmina in the package name.
 ```
