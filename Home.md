@@ -9,8 +9,8 @@ https://launchpad.net/~remmina-ppa-team/+archive/ubuntu/remmina-next
 To install it, just copy and paste the following three lines on a terminal window
 ```
 sudo apt-add-repository ppa:remmina-ppa-team/remmina-next
-sudo apt-get update
-sudo apt-get install remmina remmina-plugin-rdp remmina-plugin-secret
+sudo apt update
+sudo apt install remmina remmina-plugin-rdp remmina-plugin-secret
 ```
 Don't forget to exit/kill al your running instances of remmina. The best way to do it is to **reboot** your PC. Or, if you cannot reboot, kill all running remmina with
 ```
@@ -40,7 +40,7 @@ sudo apt install -t stretch-backports remmina remmina-plugin-rdp remmina-plugin-
 
 We have our Remmina package repository for Raspbian Pixel 9.X (stretch), tested on RPi 3B and 3B+, use the following commands to add our repository to your Raspbian:
 ```
-sudo apt-get install dirmngr
+sudo apt install dirmngr
 sudo apt-key adv --fetch-keys http://www.remmina.org/raspbian/remmina_raspbian.asc
 sudo bash -c 'echo "deb http://www.remmina.org/raspbian/ stretch main" > /etc/apt/sources.list.d/remmina_raspbian.list'
 ```
