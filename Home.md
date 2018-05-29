@@ -18,6 +18,8 @@ sudo killall remmina
 ```
 By default the RDP, SSH and SFTP plugins are installed. You can view a list of available plugins with `apt-cache search remmina-plugin`
 
+If you are willing [to test the development version](https://github.com/FreeRDP/Remmina/wiki/Testing-under-Ubuntu-with-the-remmina-next-daily-PPA), you must use an another ppa.
+
 The remmina-next PPA can be used for Raspberry Pi 2 and 3, provided that you are running one of the supported *ubuntu derivatives on your Raspberry Pi.
 
 ### For Debian 9 (Stretch) users, Remmina is available from the Backports repository ###
