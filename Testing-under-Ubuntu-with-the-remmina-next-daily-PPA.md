@@ -9,17 +9,17 @@ If you want to help testing remmina before an official release, you can switch t
 
 
 1. Install the ppa-purge package
-```sudo apt-get install ppa-purge```
+```sudo apt install ppa-purge```
 2. Purge the remmina-next PPA
 ```sudo ppa-purge ppa:remmina-ppa-team/remmina-next```
 3. Install the remmina-next-daily PPA
 ```
 sudo apt-add-repository ppa:remmina-ppa-team/remmina-next-daily
-sudo apt-get update
+sudo apt update
 ```
 4. Install remmina packages
 ```
-sudo apt-get install remmina \
+sudo apt install remmina \
    remmina-plugin-rdp \
    libfreerdp-plugins-standard
 ```
