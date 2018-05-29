@@ -28,7 +28,10 @@ sudo apt install remmina remmina-plugin-rdp libfreerdp-plugins-standard
 ```
 sudo apt upgrade
 ```
-
+You might need to perform the following command to remove the previous remmina from memory:
+```
+sudo killall remmina
+```
 
 
 Happy testing :)
