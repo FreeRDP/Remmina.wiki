@@ -18,11 +18,18 @@ sudo apt-add-repository ppa:remmina-ppa-team/remmina-next-daily
 sudo apt update
 ```
 4. Install remmina packages
+
+* if not installed previously
 ```
-sudo apt install remmina \
-   remmina-plugin-rdp \
-   libfreerdp-plugins-standard
+sudo apt install remmina remmina-plugin-rdp libfreerdp-plugins-standard
 ```
+
+* if installed previously, just do: 
+```
+sudo apt upgrade
+```
+
+
 
 Happy testing :)
 
