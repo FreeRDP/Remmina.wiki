@@ -1,3 +1,10 @@
+# IMPORTANT NOTICE
+
+We are moving to [gitlab](https://gitlab.com/DAGUniverse/Remmina)
+
+* [issues URL](https://gitlab.com/DAGUniverse/Remmina/issues)
+* [wiki URL](https://gitlab.com/DAGUniverse/Remmina/wikis/home)
+
 Welcome to the Remmina wiki!
 
 ## FOR END USERS ##
