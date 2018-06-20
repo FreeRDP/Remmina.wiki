@@ -1,8 +1,8 @@
 # IMPORTANT NOTICE
 
-We are moving to [gitlab](https://gitlab.com/DAGUniverse/Remmina)
+We are on [gitlab](https://gitlab.com/DAGUniverse/Remmina)
 
-From the 1st of July 2018 the following links have to be used instead og GitHub.
+From the 20th of June 2018 the following links have to be used instead og GitHub.
 
 * [issues URL](https://gitlab.com/DAGUniverse/Remmina/issues)
 * [wiki URL](https://gitlab.com/DAGUniverse/Remmina/wikis/home)
