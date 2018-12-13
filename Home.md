@@ -1,11 +1,11 @@
 # IMPORTANT NOTICE
 
-We are on [gitlab](https://gitlab.com/DAGUniverse/Remmina)
+We are on [gitlab](https://gitlab.com/Remmina/Remmina)
 
 From the 20th of June 2018 the following links have to be used instead og GitHub.
 
-* [issues URL](https://gitlab.com/DAGUniverse/Remmina/issues)
-* [wiki URL](https://gitlab.com/DAGUniverse/Remmina/wikis/home)
+* [issues URL](https://gitlab.com/Remmina/Remmina/issues)
+* [wiki URL](https://gitlab.com/Remmina/Remmina/wikis/home)
 
 Welcome to the Remmina wiki!
 
