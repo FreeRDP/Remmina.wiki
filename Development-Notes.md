@@ -2,7 +2,7 @@ Use this page to add useful links and notes to help out with the development
 
 # Remmina generated documentation
 
-https://daguniverse.github.io/RemminaDoc/index.html
+https://remmina.gitlab.io/remminadoc.gitlab.io/index.html
 
 # GTK3
 
